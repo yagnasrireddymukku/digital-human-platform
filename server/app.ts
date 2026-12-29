@@ -48,7 +48,7 @@ export function createApp({ config, persona, brain, localBrain, voice, mode, set
     languages: persona.languages, greeting: persona.greeting,
     callSeconds: config.callSeconds, mode, localBrain,
     // The setup checklist is for the owner's own computer, never for visitors.
-    setup: config.isLocal ? setup : [],
+    setup: config.isLocal && !mode ? setup : [],
   });
 
   const server = createServer(async (request, response) => {

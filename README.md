@@ -1,20 +1,79 @@
-# Digital human
+# Mike's digital twin
 
-A web page where people hold a live voice call with an AI version of a real person, in that person's cloned voice. It speaks English, Hindi and Telugu, and callers can interrupt it.
+A web page where people hold a live voice call with the digital twin of Madhav Reddy Yatham (Mike), founder and CEO of Rotomaker, in his cloned voice. It speaks English, Hindi and Telugu, and callers can interrupt it.
 
-## Set up
+## What we use, and why
 
-You need Node 24 or later and a [Claude API key](https://platform.claude.com/settings/keys).
+| Software | What it does here | Why we use it |
+| --- | --- | --- |
+| [Node.js](https://nodejs.org) 24 or later | Runs the app: opens the page, keeps the call connected, finds the answer and sends the voice | Free, good at live connections, and runs TypeScript directly |
+| TypeScript | The language of the server code | Catches mistakes before the app runs |
+| HTML, CSS and JavaScript | The page callers see | Works in the browser with no framework to install or update |
+| WebSocket ([`ws`](https://github.com/websockets/ws)) | The live line between the page and the server | Both sides can send at any moment, so replies are quick and can be interrupted |
+| Chrome's speech recognition | Turns the caller's speech into text | Free, and understands English, Hindi and Telugu. Chrome sends the speech to Google |
+| [Ollama](https://ollama.com) with `gemma4:e4b` | Finds the right ready-made answer when a question is worded differently | Free, and runs on this computer |
+| OmniVoice (Python and PyTorch) | Makes the cloned voice | Free for non-commercial use, and recordings stay on this computer |
 
-1. Run `npm install`, then `npm run dev`, and open http://localhost:3000 in Chrome or Edge.
-2. Paste the Claude key into the box on the page. The app checks it and saves it in `.env`. The box appears only on your own computer, and only until calls work; after that, put keys in `.env` yourself.
-3. Click the call button and allow the microphone.
+Claude and ElevenLabs are optional paid services. The app can use them, but doesn't need them.
 
-To change the person, replace `persona/portrait.jpg` (portrait shape, face in the upper half) and edit `persona/persona.json` and `persona/knowledge.md`. The app restarts when you save; reload the page afterwards. Use `npm start` on a real server.
+### What happens in a call
 
-## Run it free, without a Claude key
+```
+caller speaks → Chrome turns it into text → Node.js looks for a matching question
+              → if none matches, Ollama picks the closest one
+              → Node.js sends the ready-made voice clip → Chrome plays it
+```
 
-Install [Ollama](https://ollama.com), run `ollama pull gemma4:e4b` (6.6 GB), and set `LOCAL_MODEL=gemma4:e4b` in `.env`. A processor is too slow to write answers during a call, so in browser-voice calls this AI only finds the ready-made answer in `persona/questions.json` that fits what the caller means. When none fits, the caller hears one of the `unknownAnswers` in `persona/persona.json`, in turn; each offers another topic, and `next` names the question answered if the caller says yes. With the studio voice it writes replies itself; they are more likely to be wrong than Claude's. A Claude key, once saved, takes over. Speech still goes through the browser's speech service.
+## How to run it
+
+These steps are for Windows.
+
+### From the ZIP, with Mike's voice
+
+1. Install [Node.js](https://nodejs.org) 24 or later.
+2. Install [Ollama](https://ollama.com) and keep it open.
+3. Unzip the folder and open it. Click the address bar at the top, type `cmd` and press Enter.
+4. Run these one at a time. The first is a 6.6 GB download, needed only once.
+
+   ```
+   ollama pull gemma4:e4b
+   npm install
+   npm start
+   ```
+
+5. Open http://localhost:3000 in Chrome, click the call button and allow the microphone.
+
+To stop, press Ctrl + C. Next time, open Ollama and run only `npm start`.
+
+### From GitHub
+
+Mike's voice files and the settings file `.env` are private, so they are not on GitHub. Without them the app speaks in the browser's own voice.
+
+1. Install Node.js and Ollama as above.
+2. Download the code and open a command window in its folder.
+3. Run `copy .env.example .env`, open `.env` in Notepad, set `LOCAL_MODEL=gemma4:e4b` and save.
+4. Follow steps 4 and 5 above.
+
+To add Mike's voice, get the `voice-engine` folder from the project owner, put it in the project folder, set `VOICE_ENGINE=voice-engine` in `.env` and restart.
+
+### If something goes wrong
+
+| Problem | What to do |
+| --- | --- |
+| The page doesn't open | Check that `npm start` is still running in the command window |
+| "The local AI isn't running" | Open Ollama from the Start menu and call again |
+| The app can't hear you | Connect a microphone and allow it in Chrome |
+| The voice isn't Mike's | Check that `voice-engine` is there and `VOICE_ENGINE=voice-engine` is in `.env` |
+
+## Change the person or the answers
+
+Use `npm run dev` while you make changes: the app restarts when you save, and you then reload the page. Replace `persona/portrait.jpg` (portrait shape, face in the upper half) and edit `persona/persona.json`, `persona/questions.json` and `persona/knowledge.md`. New answers need the full voice model to be spoken in the cloned voice; the ZIP holds only the clips already made.
+
+## The local AI and Claude
+
+A processor is too slow to write answers during a call, so in browser-voice calls the local AI only finds the ready-made answer in `persona/questions.json` that fits what the caller means. When none fits, the caller hears one of the `unknownAnswers` in `persona/persona.json`, in turn; each offers another topic, and `next` names the question answered if the caller says yes. With the studio voice it writes replies itself; they are more likely to be wrong than Claude's.
+
+To use Claude instead, put a [Claude API key](https://platform.claude.com/settings/keys) in `.env` as `ANTHROPIC_API_KEY`. It takes over from the local AI.
 
 ## Two kinds of call
 
@@ -41,7 +100,7 @@ The tagline, bio, topics, invitation and greeting in `persona/persona.json` also
 
 ### Free, on this computer
 
-`voice-engine/` holds the OmniVoice model, its Python environment (`env/`) and a short sample of the person's voice for each language. `VOICE_ENGINE=voice-engine` in `.env` turns it on; it then replaces both the browser voice and ElevenLabs. No recording leaves the computer.
+On the owner's computer, `voice-engine/` holds the OmniVoice model, its Python environment (`env/`, which must be made again on another computer) and a short sample of the person's voice for each language. `VOICE_ENGINE=voice-engine` in `.env` turns it on; it then replaces both the browser voice and ElevenLabs. No recording leaves the computer.
 
 To change the voice, replace `reference-en.wav`, `reference-hi.wav` or `reference-te.wav` with 4 to 7 seconds of clear, lively speech by one person, ending at a pause, and put its exact words in the `.txt` file of the same name. A wrong transcript spoils the voice, and a recording cut off mid-word adds that word to the start of everything it says. Restart the app afterwards.
 
