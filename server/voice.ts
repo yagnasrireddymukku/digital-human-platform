@@ -30,7 +30,10 @@ export class LocalVoice implements Voice {
   constructor(engine: string, port: number) {
     this.engine = engine;
     this.url = `http://127.0.0.1:${port}/speak`;
-    const python = join(engine, 'env', process.platform === 'win32' ? 'Scripts/python.exe' : 'bin/python');
+    // python/ is complete and works on any Windows computer; env/ only where it was made.
+    const own = join(engine, 'python/python.exe');
+    const python = process.platform === 'win32' && existsSync(own) ? own
+      : join(engine, 'env', process.platform === 'win32' ? 'Scripts/python.exe' : 'bin/python');
     const script = resolve(import.meta.dirname, '../scripts/voice_server.py');
     // It stops by itself when this program ends, because its input closes.
     const helper = spawn(python, ['-X', 'utf8', script, String(port), engine], { stdio: ['pipe', 'pipe', 'pipe'] });

@@ -19,6 +19,7 @@ import numpy as np
 import torch
 from omnivoice import OmniVoice
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # The built-in Python does not look here by itself.
 import fast_voice
 
 ENGINE = Path(sys.argv[2])

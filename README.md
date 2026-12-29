@@ -67,7 +67,7 @@ To add Mike's voice, get the `voice-engine` folder from the project owner, put i
 
 ## Change the person or the answers
 
-Use `npm run dev` while you make changes: the app restarts when you save, and you then reload the page. Replace `persona/portrait.jpg` (portrait shape, face in the upper half) and edit `persona/persona.json`, `persona/questions.json` and `persona/knowledge.md`. New answers need the full voice model to be spoken in the cloned voice; the ZIP holds only the clips already made.
+Use `npm run dev` while you make changes: the app restarts when you save, and you then reload the page. Replace `persona/portrait.jpg` (portrait shape, face in the upper half) and edit `persona/persona.json`, `persona/questions.json` and `persona/knowledge.md`. New answers need the full voice model to be spoken in the cloned voice: the full ZIP includes it, the small ZIP holds only the clips already made.
 
 ## The local AI and Claude
 
@@ -100,7 +100,9 @@ The tagline, bio, topics, invitation and greeting in `persona/persona.json` also
 
 ### Free, on this computer
 
-On the owner's computer, `voice-engine/` holds the OmniVoice model, its Python environment (`env/`, which must be made again on another computer) and a short sample of the person's voice for each language. `VOICE_ENGINE=voice-engine` in `.env` turns it on; it then replaces both the browser voice and ElevenLabs. No recording leaves the computer.
+On the owner's computer, `voice-engine/` holds the OmniVoice model, a complete Python (`python/`, the official embeddable Python 3.13 with every package the voice needs) and a short sample of the person's voice for each language. `VOICE_ENGINE=voice-engine` in `.env` turns it on; it then replaces both the browser voice and ElevenLabs. No recording leaves the computer.
+
+`python/` works on any 64-bit Windows computer, with nothing to install. An `env/` folder (a normal Python virtual environment) is used only when `python/` is missing; it works only on the computer where it was made, so leave it out when you share the project.
 
 To change the voice, replace `reference-en.wav`, `reference-hi.wav` or `reference-te.wav` with 4 to 7 seconds of clear, lively speech by one person, ending at a pause, and put its exact words in the `.txt` file of the same name. A wrong transcript spoils the voice, and a recording cut off mid-word adds that word to the start of everything it says. Restart the app afterwards.
 
