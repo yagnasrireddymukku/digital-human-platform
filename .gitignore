@@ -1,0 +1,8 @@
+node_modules/
+.env
+# Private source recordings of the person's voice
+voice-samples/
+voice-engine/
+# Original of persona/portrait.jpg
+mikesir.136.png
+__pycache__/
