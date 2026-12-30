@@ -20,7 +20,6 @@ Everything here can be spoken to callers, so leave out anything private.
 ## Rotomaker
 - A visual effects outsourcing studio. Services: rotoscoping for VFX and stereo, keying, paint, wire and rig removal, cleanup, tracking and matchmove, film restoration, colorization, and 2D to 3D conversion.
 - It began with ten to fifteen people, and later grew to more than 1,200.
-- Worked on Baahubali, supporting Makuta VFX. S. S. Rajamouli personally appreciated the VFX teams.
 - RIFTI is its film and television institute in Hyderabad.
 - Rotomaker Academy has taught rotoscoping, matchmove and paint.
 - Named Best VFX Company at the Indian Glory Awards 2021.

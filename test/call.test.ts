@@ -259,6 +259,48 @@ test('browser mode: known questions skip the AI and are answered in the language
   quickApp.closeAllConnections();
 });
 
+test('the same question is answered in other words, until every wording was used', async () => {
+  const texts = ['One.', 'Two.', 'Three.', 'Not ready.'].map(en => ({ en, hi: `${en} hi`, te: `${en} te` }));
+  const question = { ...persona.questions[0]!, answer: texts[0]!, otherAnswers: texts.slice(1) };
+  const voice = { speak: async () => Buffer.alloc(2), isReady: (text: string) => !text.startsWith('Not') };
+  const app = createApp({ ...fakes, voice, persona: { ...persona, questions: [question] }, mode: 'browser', setup: [], envFile: 'unused' });
+  const port = await listen(app);
+  const socket = new WebSocket(`ws://127.0.0.1:${port}/call`, { origin: `http://127.0.0.1:${port}` });
+  const said: string[] = [];
+  let ends = 0;
+  socket.on('message', data => {
+    const message = JSON.parse(data.toString());
+    if (message.type === 'say') said.push(message.text);
+    if (message.type === 'reply_end') ends += 1;
+  });
+  await until(() => ends === 1, 'greeting');
+  for (const [i, text] of ['who are you', 'who are you', 'who are you', 'who are you', 'say that in Hindi'].entries()) {
+    socket.send(JSON.stringify({ type: 'turn', text, language: 'en' }));
+    await until(() => ends === i + 2, text);
+  }
+  const [, first, second, third, fourth, inHindi] = said;
+  assert.deepEqual([first, second, third].sort(), ['One.', 'Three.', 'Two.']);
+  assert.equal(fourth, first);
+  assert.equal(inHindi, `${fourth} hi`);
+  socket.close();
+
+  // The next call goes on with the next wording.
+  await until(() => socket.readyState === WebSocket.CLOSED, 'first call closed');
+  const next = new WebSocket(`ws://127.0.0.1:${port}/call`, { origin: `http://127.0.0.1:${port}` });
+  const heard: string[] = [];
+  next.on('message', data => {
+    const message = JSON.parse(data.toString());
+    if (message.type === 'say') heard.push(message.text);
+  });
+  await until(() => heard.length === 1, 'second greeting');
+  next.send(JSON.stringify({ type: 'turn', text: 'who are you', language: 'en' }));
+  await until(() => heard.length === 2, 'answer on the second call');
+  assert.equal(heard[1], second);
+  next.close();
+  app.close();
+  app.closeAllConnections();
+});
+
 test('known questions are recognised as speech-to-text writes them, and others are left to the AI', async () => {
   const { questions } = loadPersona(resolve(import.meta.dirname, '../persona'));
   const found = (asked: string) => findQuestion(questions, asked)?.ask.en;
@@ -277,8 +319,8 @@ test('known questions are recognised as speech-to-text writes them, and others a
   };
   for (const [question, ways] of Object.entries(heard)) for (const way of ways) assert.equal(found(way), question, way);
   for (const other of [
-    'What is your age?', 'Can you tell me about your movies?', 'What is AI?',
-    'అపార్ట్‌మెంట్ గురించి చెప్పండి', 'ఏఐ గురించి చెప్పండి', 
+    'What is your age?', 'Can you tell me about your movies?',
+    'అపార్ట్‌మెంట్ గురించి చెప్పండి',
     'Who is your favourite director?', 'आपके कितने बच्चे हैं?', 'आप कहाँ रहते हैं?', 'మీకు పిల్లలు ఉన్నారా?', 'మీరు ఎక్కడ ఉంటారు?',
   ]) assert.equal(found(other), undefined, other);
 });

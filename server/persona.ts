@@ -11,6 +11,8 @@ export interface Question {
   /** Other ways people ask the same thing. */
   also?: Partial<Record<Language, string[]>>;
   answer: Localized;
+  /** The same answer in other words, so callers don't hear it repeated. */
+  otherAnswers?: Localized[];
 }
 
 export interface Persona {
@@ -87,10 +89,11 @@ export function loadPersona(dir: string): Persona {
     languages,
     greeting: localized(raw.greeting, 'persona.json: "greeting"'),
     unknownAnswers,
-    questions: questions.map(({ ask, also, answer }, i) => ({
+    questions: questions.map(({ ask, also, answer, otherAnswers }, i) => ({
       also,
       ask: localized(ask, `questions.json: "ask" of question ${i + 1}`),
       answer: localized(answer, `questions.json: "answer" of question ${i + 1}`),
+      otherAnswers: otherAnswers?.map(other => localized(other, `questions.json: "otherAnswers" of question ${i + 1}`)),
     })),
     speakingStyle: text('speakingStyle'),
     usesOwnVoice: raw.usesOwnVoice === true,

@@ -1,6 +1,7 @@
 import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import type { Language } from './brain.ts';
 
@@ -8,6 +9,8 @@ import type { Language } from './brain.ts';
 export interface Voice {
   /** Returns 24 kHz 16-bit mono PCM. */
   speak(text: string, signal: AbortSignal): Promise<Buffer>;
+  /** Whether this text plays without a wait. */
+  isReady?(text: string): boolean;
 }
 
 export function languageOf(text: string): Language {
@@ -25,7 +28,8 @@ export class LocalVoice implements Voice {
   private engine: string;
   private url: string;
   private ready: Promise<void>;
-  private prepared = new Map<string, Buffer>();
+  /** The file of each text whose speech is on disk. */
+  private prepared = new Map<string, string>();
 
   constructor(engine: string, port: number) {
     this.engine = engine;
@@ -57,17 +61,29 @@ export class LocalVoice implements Voice {
   async prepare(texts: string[]): Promise<void> {
     const folder = join(this.engine, 'prepared');
     mkdirSync(folder, { recursive: true });
+    const samples = new Map<Language, Buffer>();
+    const missing: [text: string, file: string][] = [];
+    // Everything on disk is usable at once, before the slow work on what is new.
     for (const text of texts.map(text => text.trim())) {
-      const sample = readFileSync(join(this.engine, `reference-${languageOf(text)}.wav`));
-      const file = join(folder, `${createHash('sha256').update(sample).update(`${PREPARED_STEPS} ${text}`).digest('hex').slice(0, 32)}.pcm`);
-      if (!existsSync(file)) writeFileSync(file, await this.speak(text, new AbortController().signal, PREPARED_STEPS));
-      this.prepared.set(text, readFileSync(file));
+      const language = languageOf(text);
+      if (!samples.has(language)) samples.set(language, readFileSync(join(this.engine, `reference-${language}.wav`)));
+      const file = join(folder, `${createHash('sha256').update(samples.get(language)!).update(`${PREPARED_STEPS} ${text}`).digest('hex').slice(0, 32)}.pcm`);
+      if (existsSync(file)) this.prepared.set(text, file);
+      else missing.push([text, file]);
     }
+    for (const [text, file] of missing) {
+      writeFileSync(file, await this.speak(text, new AbortController().signal, PREPARED_STEPS));
+      this.prepared.set(text, file);
+    }
+  }
+
+  isReady(text: string): boolean {
+    return this.prepared.has(text.trim());
   }
 
   async speak(text: string, signal: AbortSignal, steps = LIVE_STEPS): Promise<Buffer> {
     const prepared = this.prepared.get(text.trim());
-    if (prepared) return prepared;
+    if (prepared) return readFile(prepared);
     await this.ready;
     const response = await fetch(this.url, { method: 'POST', body: JSON.stringify({ text: text.trim(), language: languageOf(text), steps }), signal });
     if (!response.ok) throw new Error(`The voice helper answered ${response.status}`);

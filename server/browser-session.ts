@@ -12,9 +12,15 @@ export const asLanguage = (value: unknown): Language => (value === 'hi' || value
 
 /** Everything said word for word on many calls, so its speech can be made ahead of time. */
 export function readyMadeLines(persona: Persona): string[] {
-  return [persona.greeting, ...persona.unknownAnswers.map(answer => answer.text), ...persona.questions.map(question => question.answer)]
+  return [persona.greeting, ...persona.unknownAnswers.map(answer => answer.text), ...persona.questions.map(question => question.answer),
+    ...persona.questions.flatMap(question => question.otherAnswers ?? [])]
     .flatMap(text => persona.languages.map(language => text[language]));
 }
+
+/** The wording each answer had last on any call, so that the next call goes on from there. */
+const lastWording = new WeakMap<Question, number>();
+/** Counts on from call to call too. */
+let unknowns = 0;
 
 /**
  * A call where the caller's browser does the listening and speaking, so no
@@ -37,7 +43,8 @@ export class BrowserSession {
   private last: Question | undefined;
   /** What the caller hears next if they accept what was just offered. */
   private offer: Question | undefined;
-  private unknowns = 0;
+  /** Which wording of each answer this caller heard last. */
+  private wordings = new Map<Question, number>();
   private callTimer: NodeJS.Timeout;
   private idleTimer: NodeJS.Timeout | undefined;
 
@@ -87,14 +94,23 @@ export class BrowserSession {
     this.offer = undefined;
     const repeat = rest !== undefined && asksToRepeat(rest);
     const known = offer ?? findQuestion(questions, question) ?? (repeat ? this.last : rest && findQuestion(questions, rest));
-    if (known) this.tell(known, language);
+    if (known) this.tell(known, language, repeat && known === this.last);
     else if (this.brain.choose) this.choose(repeat || !rest ? question : rest, language).catch(error => this.fail(error));
     else this.compose().catch(error => this.fail(error));
   }
 
-  private tell(question: Question, language: Language): Promise<void> {
+  /** A caller hears every wording before one comes again, and a new call goes on from the last call. `again` keeps the wording. */
+  private tell(question: Question, language: Language, again = false): Promise<void> {
     this.last = question;
-    return this.recite(question.answer[language]);
+    const answers = [question.answer, ...question.otherAnswers ?? []];
+    const before = this.wordings.get(question);
+    const start = before !== undefined && again ? before : (before ?? lastWording.get(question) ?? Math.floor(Math.random() * answers.length)) + 1;
+    // While the voice is still being prepared, only wordings that play at once are used.
+    const order = answers.map((_, i) => (start + i) % answers.length);
+    const wording = order.find(i => this.voice?.isReady?.(answers[i]![language]) ?? true) ?? 0;
+    this.wordings.set(question, wording);
+    lastWording.set(question, wording);
+    return this.recite(answers[wording]![language]);
   }
 
   /** Has the AI find the ready-made answer that fits, and says it. */
@@ -106,7 +122,7 @@ export class BrowserSession {
       if (reply !== this.reply) return;
       if (known) return await this.tell(known, language);
       const { unknownAnswers } = this.persona;
-      const { text, next } = unknownAnswers[this.unknowns++ % unknownAnswers.length]!;
+      const { text, next } = unknownAnswers[unknowns++ % unknownAnswers.length]!;
       this.offer = next;
       await this.recite(text[language]);
     } catch (error) {

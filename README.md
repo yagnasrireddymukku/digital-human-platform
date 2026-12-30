@@ -90,7 +90,7 @@ The app uses the studio voice as soon as an ElevenLabs key is saved, unless `VOI
 
 ## Questions and languages
 
-`persona/questions.json` holds common questions, each with an answer in English, Hindi and Telugu. A caller who asks one hears that exact answer about a second after they stop talking, without the AI. The wording needn't be exact: add other ways of asking under `also`. Questions worded quite differently are matched by the AI, which adds about a second. The more questions you add, the more callers can ask. Have the person approve every answer.
+`persona/questions.json` holds common questions, each with an answer in English, Hindi and Telugu. A caller who asks one hears that exact answer about a second after they stop talking, without the AI. The wording needn't be exact: add other ways of asking under `also`. `otherAnswers` holds the same answer in other words: a caller who asks again hears a different one, and none comes back until all were used. A language model wrote these ahead of time, because writing and speaking a new answer during a call takes over 20 seconds on a processor. Questions worded quite differently are matched by the AI, which adds about a second. The more questions you add, the more callers can ask. Have the person approve every answer.
 
 There is no language to choose. The browser writes down what the caller says in all three languages at once, and `public/language.js` picks the one that makes sense. The words on the page stay in English; only the voice changes language. The greeting is spoken in the first of the three found in the browser's language settings. A caller can also ask for a language ("tell me about Rotomaker in Telugu", "say that in Hindi").
 
@@ -106,7 +106,7 @@ On the owner's computer, `voice-engine/` holds the OmniVoice model, a complete P
 
 To change the voice, replace `reference-en.wav`, `reference-hi.wav` or `reference-te.wav` with 4 to 7 seconds of clear, lively speech by one person, ending at a pause, and put its exact words in the `.txt` file of the same name. A wrong transcript spoils the voice, and a recording cut off mid-word adds that word to the start of everything it says. Restart the app afterwards.
 
-On a processor alone, making speech takes about as long as saying it. Greetings and the answers in `persona/questions.json` are made ahead of time and kept in `voice-engine/prepared/`, so they play at once. After you change them, the first start takes 10 to 20 minutes; calls work meanwhile, only slower. The OmniVoice model weights are licensed for non-commercial use (CC BY-NC); a public or commercial site needs the owners' permission or another voice service.
+On a processor alone, making speech takes about as long as saying it. Greetings and the answers in `persona/questions.json` are made ahead of time and kept in `voice-engine/prepared/`, so they play at once. Each new or changed answer takes about 15 seconds per language to make, so the whole set takes several hours the first time. Calls work meanwhile: finished answers play at once, the others are slower. The OmniVoice model weights are licensed for non-commercial use (CC BY-NC); a public or commercial site needs the owners' permission or another voice service.
 
 ### With ElevenLabs
 
