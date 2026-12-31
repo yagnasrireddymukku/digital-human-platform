@@ -67,7 +67,7 @@ To add Mike's voice, get the `voice-engine` folder from the project owner, put i
 
 ## Change the person or the answers
 
-Use `npm run dev` while you make changes: the app restarts when you save, and you then reload the page. Replace `persona/portrait.jpg` (portrait shape, face in the upper half) and edit `persona/persona.json`, `persona/questions.json` and `persona/knowledge.md`. New answers need the full voice model to be spoken in the cloned voice: the full ZIP includes it, the small ZIP holds only the clips already made.
+Use `npm run dev` while you make changes: the app restarts when you save, and you then reload the page. Replace `persona/portrait.jpg` (portrait shape, face in the upper half) and `persona/portrait-cutout.webp`, the same photo without its background, which is the one shown (delete it to show the plain photo), and edit `persona/persona.json`, `persona/questions.json` and `persona/knowledge.md`. New answers need the full voice model to be spoken in the cloned voice: the full ZIP includes it, the small ZIP holds only the clips already made.
 
 ## The local AI and Claude
 
@@ -90,7 +90,7 @@ The app uses the studio voice as soon as an ElevenLabs key is saved, unless `VOI
 
 ## Questions and languages
 
-`persona/questions.json` holds common questions, each with an answer in English, Hindi and Telugu. A caller who asks one hears that exact answer about a second after they stop talking, without the AI. The wording needn't be exact: add other ways of asking under `also`. `otherAnswers` holds the same answer in other words: a caller who asks again hears a different one, and none comes back until all were used. A language model wrote these ahead of time, because writing and speaking a new answer during a call takes over 20 seconds on a processor. Questions worded quite differently are matched by the AI, which adds about a second. The more questions you add, the more callers can ask. Have the person approve every answer.
+`persona/questions.json` holds common questions, each with an answer in English, Hindi and Telugu. A caller who asks one hears that exact answer about a second after they stop talking, without the AI. The wording needn't be exact: add other ways of asking under `also`. `otherAnswers` holds the same answer in other words: a caller who asks again hears a different one, and none comes back until all were used. A language model wrote these ahead of time, because writing and speaking a new answer during a call takes over 20 seconds on a processor. Questions worded quite differently are matched by the AI, which adds about a second. The more questions you add, the more callers can ask. `date` gives the day a question is about (the 2027 holidays have one), and a question with `nextDate`, such as "When is the next holiday?", is answered with the nearest of them that isn't over. Have the person approve every answer.
 
 There is no language to choose. The browser writes down what the caller says in all three languages at once, and `public/language.js` picks the one that makes sense. The words on the page stay in English; only the voice changes language. The greeting is spoken in the first of the three found in the browser's language settings. A caller can also ask for a language ("tell me about Rotomaker in Telugu", "say that in Hindi").
 
@@ -135,6 +135,7 @@ In a browser-voice call, the browser does the first and last steps.
 | `server/browser-session.ts` | One browser-voice call |
 | `server/questions.ts` | Recognises a common question however it is worded |
 | `public/ears.js`, `public/language.js` | Listening in three languages at once |
+| `public/light.js`, `public/voice.js` | The light behind the page, which moves with his voice, and the voice drawn as bars |
 | `server/keys.ts` | Checks and saves API keys |
 | `server/brain.ts` | Writes the replies, with Claude or a local AI |
 | `server/listener.ts` | Live transcription |

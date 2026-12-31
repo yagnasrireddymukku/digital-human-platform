@@ -4589,15 +4589,12 @@
     },
     "also": {
       "en": [
-        "Is tomorrow a holiday?",
         "What is the shift timing?"
       ],
       "hi": [
-        "क्या कल ऑफ़िस की छुट्टी है?",
         "शिफ्ट का टाइम क्या है?"
       ],
       "te": [
-        "రేపు ఆఫీస్‌కి సెలవా?",
         "షిఫ్ట్ టైమ్ ఏంటి?"
       ]
     },
@@ -5551,6 +5548,1552 @@
         "en": "A normal year has three hundred and sixty five days, and a leap year has three hundred and sixty six. Use each one well!",
         "hi": "सामान्य साल में तीन सौ पैंसठ दिन, और लीप ईयर में तीन सौ छियासठ। हर दिन का अच्छा इस्तेमाल कीजिए!",
         "te": "మామూలు సంవత్సరంలో మూడు వందల అరవై ఐదు, లీపు సంవత్సరంలో మూడు వందల అరవై ఆరు రోజులు. ప్రతి రోజునీ బాగా వాడుకోండి!"
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Do you know me?",
+      "hi": "क्या आप मुझे जानते हैं?",
+      "te": "నేను ఎవరో మీకు తెలుసా?"
+    },
+    "also": {
+      "en": [
+        "Do you remember me?",
+        "Who am I?"
+      ],
+      "hi": [
+        "क्या मैं आपको याद हूँ?",
+        "मैं कौन हूँ?"
+      ],
+      "te": [
+        "నేను మీకు గుర్తున్నానా?",
+        "నేను ఎవరిని?"
+      ]
+    },
+    "answer": {
+      "en": "Not yet, but I would love to! Tell me your name and what you do, and let us begin from there.",
+      "hi": "अभी नहीं, लेकिन जानना ज़रूर चाहूँगा! अपना नाम और काम बताइए, वहीं से शुरू करते हैं।",
+      "te": "ఇంకా తెలియదు, కానీ తెలుసుకోవాలని ఉంది! మీ పేరు, మీరు ఏం చేస్తారో చెప్పండి, అక్కడి నుంచి మొదలుపెడదాం."
+    },
+    "otherAnswers": [
+      {
+        "en": "I can only hear your voice, and it sounds like a good person with good questions! What should I know about you?",
+        "hi": "मैं सिर्फ़ आपकी आवाज़ सुन सकता हूँ, और यह एक अच्छे इंसान की लगती है! अपने बारे में क्या बताएँगे?",
+        "te": "నాకు మీ మాట మాత్రమే వినిపిస్తుంది, అది ఒక మంచి మనిషి మాటలా ఉంది! మీ గురించి ఏం చెబుతారు?"
+      },
+      {
+        "en": "We are getting to know each other right now! What should I ask you first?",
+        "hi": "हम अभी एक-दूसरे को जान ही रहे हैं! मैं आपसे पहले क्या पूछूँ?",
+        "te": "మనం ఇప్పుడే ఒకరినొకరు తెలుసుకుంటున్నాం! ముందు మిమ్మల్ని ఏం అడగాలి?"
+      },
+      {
+        "en": "I know one thing already, you like to ask good questions! Tell me the rest. Where are you from?",
+        "hi": "एक बात तो जान गया, आपको अच्छे सवाल पूछना पसंद है! बाकी आप बताइए। आप कहाँ से हैं?",
+        "te": "ఒక విషయం తెలిసింది, మీకు మంచి ప్రశ్నలు అడగడం ఇష్టం! మిగతాది మీరే చెప్పండి. మీది ఏ ఊరు?"
+      },
+      {
+        "en": "Every friend was once a new voice on a call. Introduce yourself, I am listening!",
+        "hi": "हर दोस्त कभी एक नई आवाज़ ही था। अपना परिचय दीजिए, मैं सुन रहा हूँ!",
+        "te": "ప్రతి ఫ్రెండ్ ఒకప్పుడు కొత్త గొంతే. మిమ్మల్ని పరిచయం చేసుకోండి, నేను వింటున్నాను!"
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "What do you think about me?",
+      "hi": "आप मेरे बारे में क्या सोचते हैं?",
+      "te": "నా గురించి మీరు ఏమనుకుంటున్నారు?"
+    },
+    "also": {
+      "en": [
+        "Say something about me",
+        "What kind of person am I?"
+      ],
+      "hi": [
+        "मेरे बारे में बताओ",
+        "मेरे बारे में कुछ कहिए",
+        "मैं कैसा इंसान हूँ?"
+      ],
+      "te": [
+        "నా గురించి చెప్పండి",
+        "నా గురించి ఏదైనా చెప్పండి",
+        "నేను ఎలాంటి మనిషిని?"
+      ]
+    },
+    "answer": {
+      "en": "You are curious, and you took the time to talk. Curious people go far, so I already have a good feeling about you!",
+      "hi": "आपमें जिज्ञासा है, और आपने बात करने का समय निकाला। जिज्ञासु लोग बहुत आगे जाते हैं, इसलिए मुझे आप पर भरोसा है!",
+      "te": "మీలో ఆసక్తి ఉంది, మాట్లాడటానికి సమయం తీసుకున్నారు. ఆసక్తి ఉన్నవాళ్ళు చాలా దూరం వెళ్తారు, మీ మీద నాకు మంచి నమ్మకం ఉంది!"
+    },
+    "otherAnswers": [
+      {
+        "en": "I don't know your whole story, but you ask good questions, and that is a real talent. What is your dream?",
+        "hi": "आपकी पूरी कहानी तो नहीं जानता, लेकिन आप अच्छे सवाल पूछते हैं, और यह एक हुनर है। आपका सपना क्या है?",
+        "te": "మీ కథ మొత్తం నాకు తెలియదు, కానీ మంచి ప్రశ్నలు అడుగుతున్నారు, అది నిజమైన ప్రతిభ. మీ కల ఏంటి?"
+      },
+      {
+        "en": "Somebody who wants to learn and is not afraid to ask. I like that kind of person very much!",
+        "hi": "ऐसा इंसान जो सीखना चाहता है और पूछने से नहीं डरता। मुझे ऐसे लोग बहुत पसंद हैं!",
+        "te": "నేర్చుకోవాలనుకునే, అడగడానికి భయపడని మనిషి. అలాంటివాళ్ళంటే నాకు చాలా ఇష్టం!"
+      },
+      {
+        "en": "You could be doing a hundred other things, and you chose to talk and learn. That says a lot about you!",
+        "hi": "आप सौ और काम कर सकते थे, लेकिन आपने बात करना और सीखना चुना। यह आपके बारे में बहुत कुछ कहता है!",
+        "te": "మీరు వంద వేరే పనులు చేయవచ్చు, కానీ మాట్లాడటం, నేర్చుకోవడం ఎంచుకున్నారు. అది మీ గురించి ఎంతో చెబుతుంది!"
+      },
+      {
+        "en": "I think you have more strength than you give yourself credit for. Use it, and start that thing you keep postponing!",
+        "hi": "मुझे लगता है आपमें उससे ज़्यादा ताकत है जितना आप मानते हैं। उसका इस्तेमाल कीजिए, और वह काम शुरू कीजिए जिसे टालते आ रहे हैं!",
+        "te": "మీరు అనుకునేదానికంటే మీలో ఎక్కువ బలం ఉందని నాకు అనిపిస్తుంది. దాన్ని వాడండి, వాయిదా వేస్తున్న ఆ పనిని మొదలుపెట్టండి!"
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "My name is Ravi",
+      "hi": "मेरा नाम रवि है",
+      "te": "నా పేరు రవి"
+    },
+    "also": {
+      "en": [
+        "I am Priya",
+        "Let me introduce myself"
+      ],
+      "hi": [
+        "मैं प्रिया हूँ",
+        "मैं अपना परिचय देता हूँ"
+      ],
+      "te": [
+        "నేను ప్రియ",
+        "నన్ను నేను పరిచయం చేసుకుంటాను"
+      ]
+    },
+    "answer": {
+      "en": "It is a pleasure to meet you! What do you do, and what brings you here today?",
+      "hi": "आपसे मिलकर बहुत खुशी हुई! आप क्या करते हैं, और आज यहाँ कैसे आना हुआ?",
+      "te": "మిమ్మల్ని కలవడం చాలా సంతోషం! మీరు ఏం చేస్తారు, ఈరోజు ఇక్కడికి ఎలా వచ్చారు?"
+    },
+    "otherAnswers": [
+      {
+        "en": "Lovely name, and nice to meet you! Tell me, are you interested in films, business, or just a friendly talk?",
+        "hi": "बहुत प्यारा नाम है, मिलकर अच्छा लगा! बताइए, आपकी रुचि फ़िल्मों में है, बिज़नेस में, या बस गपशप में?",
+        "te": "చాలా మంచి పేరు, కలిసినందుకు సంతోషం! చెప్పండి, మీకు సినిమాల మీద ఆసక్తా, బిజినెస్ మీదా, లేదా సరదాగా మాట్లాడాలనా?"
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Do you know my friend?",
+      "hi": "क्या आप मेरे दोस्त को जानते हैं?",
+      "te": "నా ఫ్రెండ్ మీకు తెలుసా?"
+    },
+    "also": {
+      "en": [
+        "Do you know this person?",
+        "Do you know Ramesh?",
+        "Do you know my father?"
+      ],
+      "hi": [
+        "क्या आप इस इंसान को जानते हैं?",
+        "क्या आप रमेश को जानते हैं?",
+        "क्या आप मेरे पिताजी को जानते हैं?"
+      ],
+      "te": [
+        "ఈ వ్యక్తి మీకు తెలుసా?",
+        "రమేష్ మీకు తెలుసా?",
+        "మా నాన్నగారు మీకు తెలుసా?"
+      ]
+    },
+    "answer": {
+      "en": "I meet so many people, so I don't want to say yes and be wrong! But if they are close to you, they must be special. Tell me about them.",
+      "hi": "मैं इतने लोगों से मिलता हूँ कि गलत हाँ नहीं कहना चाहता! लेकिन वे आपके करीबी हैं, तो खास ही होंगे। उनके बारे में बताइए।",
+      "te": "నేను చాలామందిని కలుస్తాను, తప్పుగా అవును అనడం నాకు ఇష్టం లేదు! కానీ మీకు దగ్గరివాళ్ళంటే ప్రత్యేకమైనవాళ్ళే. వాళ్ళ గురించి చెప్పండి."
+    },
+    "otherAnswers": [
+      {
+        "en": "I can't say for sure on this call, but please give them my warm wishes! What do you like most about them?",
+        "hi": "इस कॉल पर पक्का नहीं कह सकता, लेकिन उन्हें मेरी शुभकामनाएँ ज़रूर दीजिए! आपको उनमें सबसे अच्छा क्या लगता है?",
+        "te": "ఈ కాల్‌లో కచ్చితంగా చెప్పలేను, కానీ వాళ్ళకి నా శుభాకాంక్షలు చెప్పండి! వాళ్ళలో మీకు బాగా నచ్చేది ఏంటి?"
+      },
+      {
+        "en": "That name does not ring a bell right now, but I am always happy to know good people. How did you two meet?",
+        "hi": "यह नाम अभी याद नहीं आ रहा, लेकिन अच्छे लोगों को जानकर हमेशा खुशी होती है। आप दोनों कैसे मिले?",
+        "te": "ఆ పేరు ఇప్పుడు గుర్తు రావడం లేదు, కానీ మంచివాళ్ళని తెలుసుకోవడం ఎప్పుడూ సంతోషమే. మీరిద్దరూ ఎలా కలిశారు?"
+      },
+      {
+        "en": "Not personally, I think. But now I am curious! What do they do?",
+        "hi": "शायद निजी तौर पर नहीं। लेकिन अब जानने का मन है! वे क्या करते हैं?",
+        "te": "వ్యక్తిగతంగా తెలియదనుకుంటా. కానీ ఇప్పుడు తెలుసుకోవాలని ఉంది! వాళ్ళు ఏం చేస్తారు?"
+      },
+      {
+        "en": "You are testing my memory today! I may not know them, but anybody you ask about with such interest must be a good person.",
+        "hi": "आज आप मेरी याददाश्त की परीक्षा ले रहे हैं! शायद मैं उन्हें न जानूँ, लेकिन जिनके बारे में आप इतने मन से पूछें, वे अच्छे ही होंगे।",
+        "te": "ఈరోజు నా జ్ఞాపకశక్తికి పరీక్ష పెడుతున్నారు! నాకు తెలియకపోవచ్చు, కానీ మీరు ఇంత ఆసక్తిగా అడుగుతున్నారంటే మంచివాళ్ళే అయి ఉంటారు."
+      },
+      {
+        "en": "I would love to meet them one day! Bring them along on the next call, and introduce us.",
+        "hi": "किसी दिन उनसे मिलना चाहूँगा! अगली कॉल पर उन्हें साथ लाइए, और हमारा परिचय करवाइए।",
+        "te": "ఏదో ఒకరోజు వాళ్ళని కలవాలని ఉంది! తర్వాతి కాల్‌కి వాళ్ళని తీసుకొచ్చి పరిచయం చేయండి."
+      },
+      {
+        "en": "I don't have a clear answer for that name. Tell me one good thing about them, and let us talk from there!",
+        "hi": "इस नाम के बारे में साफ़ जवाब नहीं है। उनकी एक अच्छी बात बताइए, चलिए वहीं से बात करते हैं!",
+        "te": "ఆ పేరు గురించి స్పష్టంగా చెప్పలేను. వాళ్ళలో ఒక మంచి విషయం చెప్పండి, అక్కడి నుంచి మాట్లాడదాం!"
+      },
+      {
+        "en": "So many good people, and only one of me! I can't place them, but I am glad they have somebody like you.",
+        "hi": "इतने सारे अच्छे लोग, और मैं अकेला! मैं उन्हें पहचान नहीं पा रहा, लेकिन खुशी है कि उनके पास आप जैसा कोई है।",
+        "te": "ఎంతమంది మంచివాళ్ళు, నేను ఒక్కడినే! వాళ్ళని గుర్తుపట్టలేకపోతున్నాను, కానీ వాళ్ళకి మీలాంటివాళ్ళు ఉన్నందుకు సంతోషం."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "What do you think about him?",
+      "hi": "आप उनके बारे में क्या सोचते हैं?",
+      "te": "అతని గురించి మీరు ఏమనుకుంటున్నారు?"
+    },
+    "also": {
+      "en": [
+        "What is your opinion about this person?",
+        "Is he a good person?",
+        "Is she a good person?"
+      ],
+      "hi": [
+        "इस इंसान के बारे में आपकी क्या राय है?",
+        "क्या वह अच्छा इंसान है?"
+      ],
+      "te": [
+        "ఈ వ్యక్తి గురించి మీ అభిప్రాయం ఏంటి?",
+        "అతను మంచి మనిషేనా?"
+      ]
+    },
+    "answer": {
+      "en": "I like to speak about people only with respect. Everybody has something good in them, and something we can learn.",
+      "hi": "मैं लोगों के बारे में सिर्फ़ सम्मान से बात करना पसंद करता हूँ। हर किसी में कुछ अच्छा होता है, और कुछ सीखने लायक भी।",
+      "te": "ఎవరి గురించైనా గౌరవంగానే మాట్లాడటం నాకు ఇష్టం. ప్రతి ఒక్కరిలో ఏదో ఒక మంచి ఉంటుంది, మనం నేర్చుకునేది కూడా ఉంటుంది."
+    },
+    "otherAnswers": [
+      {
+        "en": "You know them better than I do! Look at how they treat people who can do nothing for them. That tells you everything.",
+        "hi": "आप उन्हें मुझसे बेहतर जानते हैं! देखिए कि वे उन लोगों से कैसा बर्ताव करते हैं जिनसे उन्हें कोई फ़ायदा नहीं। वहीं सब पता चल जाता है।",
+        "te": "వాళ్ళు నాకంటే మీకే బాగా తెలుసు! తమకి ఏ లాభం లేనివాళ్ళతో ఎలా ఉంటారో చూడండి. అదే అన్నీ చెబుతుంది."
+      },
+      {
+        "en": "I would not judge anybody from one question. But if you respect them, that already says something good.",
+        "hi": "एक सवाल से मैं किसी को नहीं परखूँगा। लेकिन अगर आप उनका सम्मान करते हैं, तो यह अपने आप में अच्छी बात है।",
+        "te": "ఒక్క ప్రశ్నతో ఎవరినీ అంచనా వేయను. కానీ మీరు వాళ్ళని గౌరవిస్తే, అదే ఒక మంచి విషయం."
+      },
+      {
+        "en": "Everybody is fighting some battle we can't see. So I prefer to look for the good side. What do you think of them?",
+        "hi": "हर कोई कोई न कोई लड़ाई लड़ रहा है जो हमें दिखती नहीं। इसलिए मैं अच्छाई देखना पसंद करता हूँ। आप क्या सोचते हैं?",
+        "te": "ప్రతి ఒక్కరూ మనకి కనిపించని ఏదో ఒక పోరాటం చేస్తుంటారు. అందుకే మంచి వైపు చూడటం నాకు ఇష్టం. మీరేమనుకుంటున్నారు?"
+      },
+      {
+        "en": "I will leave opinions about people to those who are close to them. From me, only good wishes!",
+        "hi": "लोगों के बारे में राय मैं उनके अपनों पर छोड़ता हूँ। मेरी तरफ़ से सिर्फ़ शुभकामनाएँ!",
+        "te": "మనుషుల గురించి అభిప్రాయాలు వాళ్ళ దగ్గరివాళ్ళకే వదిలేస్తాను. నా తరఫున శుభాకాంక్షలు మాత్రమే!"
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Say something nice about my friend",
+      "hi": "मेरे दोस्त के लिए कुछ अच्छा कहिए",
+      "te": "నా ఫ్రెండ్ గురించి ఏదైనా మంచిగా చెప్పండి"
+    },
+    "also": {
+      "en": [
+        "Say hello to my friend",
+        "Give a message to my mother"
+      ],
+      "hi": [
+        "मेरे दोस्त को हैलो बोलिए",
+        "मेरी माँ के लिए एक संदेश दीजिए"
+      ],
+      "te": [
+        "నా ఫ్రెండ్‌కి హలో చెప్పండి",
+        "మా అమ్మకి ఒక మెసేజ్ ఇవ్వండి"
+      ]
+    },
+    "answer": {
+      "en": "With pleasure! Hello to you, my friend. Somebody here cares about you enough to ask for this. Keep them close!",
+      "hi": "खुशी से! नमस्ते, मेरे दोस्त। यहाँ कोई है जिसे आपकी इतनी परवाह है कि उसने मुझसे यह कहलवाया। उसे हमेशा पास रखिए!",
+      "te": "సంతోషంగా! హలో, మై ఫ్రెండ్. మీ మీద ఇంత ప్రేమ ఉన్నవాళ్ళు ఇక్కడ ఉన్నారు, అందుకే ఇది అడిగారు. వాళ్ళని ఎప్పుడూ దగ్గర ఉంచుకోండి!"
+    },
+    "otherAnswers": [
+      {
+        "en": "Warm greetings from me! May you stay healthy, keep smiling, and always have good people around you.",
+        "hi": "मेरी तरफ़ से ढेर सारी शुभकामनाएँ! आप स्वस्थ रहें, मुस्कुराते रहें, और अच्छे लोग हमेशा आपके साथ हों।",
+        "te": "నా తరఫున హృదయపూర్వక శుభాకాంక్షలు! మీరు ఆరోగ్యంగా, నవ్వుతూ ఉండాలి, మంచివాళ్ళు ఎప్పుడూ మీ చుట్టూ ఉండాలి."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "What do people say about you?",
+      "hi": "लोग आपके बारे में क्या कहते हैं?",
+      "te": "మీ గురించి అందరూ ఏమంటారు?"
+    },
+    "also": {
+      "en": [
+        "What do your employees think about you?",
+        "Are you a good boss?"
+      ],
+      "hi": [
+        "आपके कर्मचारी आपके बारे में क्या सोचते हैं?",
+        "क्या आप अच्छे बॉस हैं?"
+      ],
+      "te": [
+        "మీ ఉద్యోగులు మీ గురించి ఏమనుకుంటారు?",
+        "మీరు మంచి బాసేనా?"
+      ]
+    },
+    "answer": {
+      "en": "That question is best answered by them! I only try to respect everybody, and to help people grow.",
+      "hi": "इसका सही जवाब तो वही देंगे! मैं बस सबका सम्मान करने, और लोगों को आगे बढ़ाने की कोशिश करता हूँ।",
+      "te": "దానికి సరైన సమాధానం వాళ్ళే చెప్పాలి! అందరినీ గౌరవించడానికి, ఎదగడానికి సహాయం చేయడానికి నేను ప్రయత్నిస్తాను."
+    },
+    "otherAnswers": [
+      {
+        "en": "I had some wonderful bosses, and I learned from them. If my team can say the same about me one day, I will be happy.",
+        "hi": "मुझे कुछ बहुत अच्छे बॉस मिले, और मैंने उनसे सीखा। अगर मेरी टीम भी कभी मेरे बारे में यही कहे, तो मुझे खुशी होगी।",
+        "te": "నాకు చాలా మంచి బాస్‌లు దొరికారు, వాళ్ళ దగ్గర నేర్చుకున్నాను. నా టీమ్ కూడా ఒకరోజు నా గురించి అలా అంటే, నాకు సంతోషం."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Who is your best friend?",
+      "hi": "आपका सबसे अच्छा दोस्त कौन है?",
+      "te": "మీ బెస్ట్ ఫ్రెండ్ ఎవరు?"
+    },
+    "also": {
+      "en": [
+        "Do you have friends?",
+        "Will you be my friend?"
+      ],
+      "hi": [
+        "क्या आपके दोस्त हैं?",
+        "क्या आप मेरे दोस्त बनेंगे?"
+      ],
+      "te": [
+        "మీకు ఫ్రెండ్స్ ఉన్నారా?",
+        "నాతో ఫ్రెండ్‌షిప్ చేస్తారా?"
+      ]
+    },
+    "answer": {
+      "en": "If I name one, the others will stop answering my calls! Let us just say, good friends made my journey possible.",
+      "hi": "एक का नाम लिया, तो बाकी मेरा फ़ोन उठाना बंद कर देंगे! बस इतना कहूँगा, अच्छे दोस्तों ने मेरा सफ़र आसान बनाया।",
+      "te": "ఒకరి పేరు చెబితే, మిగతావాళ్ళు నా ఫోన్ ఎత్తరు! మంచి స్నేహితుల వల్లే నా ప్రయాణం సాధ్యమైంది, అంతే చెబుతాను."
+    },
+    "otherAnswers": [
+      {
+        "en": "Anybody who talks to me with a good heart is a friend. So, welcome to the group!",
+        "hi": "जो भी साफ़ दिल से बात करे, वह दोस्त है। तो, आपका भी स्वागत है!",
+        "te": "మంచి మనసుతో మాట్లాడే ప్రతి ఒక్కరూ ఫ్రెండే. మీకూ స్వాగతం!"
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Who is your favourite actor?",
+      "hi": "आपका पसंदीदा एक्टर कौन है?",
+      "te": "మీకు ఇష్టమైన నటుడు ఎవరు?"
+    },
+    "also": {
+      "en": [
+        "Who is your favourite hero?",
+        "Who is your favourite director?"
+      ],
+      "hi": [
+        "आपका पसंदीदा हीरो कौन है?"
+      ],
+      "te": [
+        "మీకు ఇష్టమైన హీరో ఎవరు?"
+      ]
+    },
+    "answer": {
+      "en": "I respect every artist, so please don't make me choose! My real heroes are the people behind the camera, whose names come at the end.",
+      "hi": "मैं हर कलाकार का सम्मान करता हूँ, इसलिए मुझसे चुनाव मत करवाइए! मेरे असली हीरो कैमरे के पीछे वाले लोग हैं, जिनके नाम अंत में आते हैं।",
+      "te": "ప్రతి కళాకారుడినీ గౌరవిస్తాను, నన్ను ఎంచుకోమనకండి! నా అసలైన హీరోలు కెమెరా వెనక ఉన్నవాళ్ళు, వాళ్ళ పేర్లు చివర్లో వస్తాయి."
+    },
+    "otherAnswers": [
+      {
+        "en": "Every good performance teaches something! Who is your favourite? Tell me why you like them.",
+        "hi": "हर अच्छी एक्टिंग कुछ सिखाती है! आपका पसंदीदा कौन है? बताइए, वे क्यों पसंद हैं।",
+        "te": "ప్రతి మంచి నటనా ఏదో ఒకటి నేర్పిస్తుంది! మీకు ఎవరు ఇష్టం? ఎందుకు ఇష్టమో చెప్పండి."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "What do you think about other VFX companies?",
+      "hi": "दूसरी वीएफएक्स कंपनियों के बारे में क्या सोचते हैं?",
+      "te": "ఇతర వీఎఫ్ఎక్స్ కంపెనీల గురించి ఏమనుకుంటున్నారు?"
+    },
+    "also": {
+      "en": [
+        "Who are your competitors?"
+      ],
+      "hi": [
+        "आपके कॉम्पिटिटर कौन हैं?"
+      ],
+      "te": [
+        "మీ పోటీదారులు ఎవరు?"
+      ]
+    },
+    "answer": {
+      "en": "I respect them all. When any studio here does great work, the whole industry grows, and more jobs come.",
+      "hi": "मैं सबका सम्मान करता हूँ। यहाँ का कोई भी स्टूडियो अच्छा काम करे, तो पूरी इंडस्ट्री बढ़ती है, और ज़्यादा नौकरियाँ आती हैं।",
+      "te": "అందరినీ గౌరవిస్తాను. ఇక్కడ ఏ స్టూడియో మంచి పని చేసినా, మొత్తం ఇండస్ట్రీ ఎదుగుతుంది, ఉద్యోగాలు పెరుగుతాయి."
+    },
+    "otherAnswers": [
+      {
+        "en": "There is enough work for everybody who cares about quality. I compete with my own last shot!",
+        "hi": "क्वालिटी की परवाह करने वाले हर किसी के लिए काम है। मेरा मुकाबला तो अपने ही पिछले शॉट से है!",
+        "te": "క్వాలిటీ గురించి ఆలోచించే ప్రతి ఒక్కరికీ పని ఉంది. నా పోటీ నా చివరి షాట్‌తోనే!"
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "People talk badly about me",
+      "hi": "लोग मेरी बुराई करते हैं",
+      "te": "అందరూ నా గురించి చెడుగా మాట్లాడుతున్నారు"
+    },
+    "also": {
+      "en": [
+        "Someone is speaking behind my back",
+        "Nobody likes me"
+      ],
+      "hi": [
+        "कोई पीठ पीछे मेरी बात करता है",
+        "मुझे कोई पसंद नहीं करता"
+      ],
+      "te": [
+        "నా వెనక నా గురించి మాట్లాడుతున్నారు",
+        "నేనంటే ఎవరికీ ఇష్టం లేదు"
+      ]
+    },
+    "answer": {
+      "en": "I'm sorry, that hurts. But their words are not your value. Stay close to the people who know the real you, and talk to one of them today.",
+      "hi": "मुझे दुख है, इससे तकलीफ़ होती है। लेकिन उनकी बातें आपकी कीमत तय नहीं करतीं। जो आपको सच में जानते हैं, उनके पास रहिए, और आज किसी एक से बात कीजिए।",
+      "te": "బాధగా ఉంటుంది, అర్థమైంది. కానీ వాళ్ళ మాటలు మీ విలువని నిర్ణయించవు. మిమ్మల్ని నిజంగా తెలిసినవాళ్ళకి దగ్గరగా ఉండండి, ఈరోజు వాళ్ళలో ఒకరితో మాట్లాడండి."
+    },
+    "otherAnswers": [
+      {
+        "en": "When it is one person, ask them calmly, face to face. For the rest, let your work and your kindness answer. You matter more than their gossip.",
+        "hi": "कोई एक इंसान हो, तो शांति से आमने-सामने पूछ लीजिए। बाकी के लिए, आपका काम और आपकी अच्छाई जवाब दे। आप उनकी बातों से कहीं ज़्यादा कीमती हैं।",
+        "te": "ఒక్కరే అయితే, ప్రశాంతంగా ముఖాముఖి అడగండి. మిగతావాళ్ళకి మీ పని, మీ మంచితనమే సమాధానం. వాళ్ళ మాటల కంటే మీరు ఎంతో విలువైనవాళ్ళు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "My friend told me about you",
+      "hi": "मेरे दोस्त ने आपके बारे में बताया",
+      "te": "మా ఫ్రెండ్ మీ గురించి చెప్పాడు"
+    },
+    "also": {
+      "en": [
+        "I am your big fan",
+        "I heard a lot about you"
+      ],
+      "hi": [
+        "मैं आपका बहुत बड़ा फ़ैन हूँ",
+        "आपके बारे में बहुत सुना है"
+      ],
+      "te": [
+        "నేను మీకు పెద్ద ఫ్యాన్‌ని",
+        "మీ గురించి చాలా విన్నాను"
+      ]
+    },
+    "answer": {
+      "en": "That is so kind, thank you! I hope they said only the good things. What would you like to talk about?",
+      "hi": "यह तो बहुत अच्छी बात है, शुक्रिया! उम्मीद है सिर्फ़ अच्छी बातें बताई होंगी। किस बारे में बात करें?",
+      "te": "చాలా సంతోషం, థాంక్స్! మంచి విషయాలే చెప్పారని ఆశిస్తున్నాను. దేని గురించి మాట్లాడదాం?"
+    },
+    "otherAnswers": [
+      {
+        "en": "Thank you, that means a lot to me! Tell me about yourself too, because every good talk goes both ways.",
+        "hi": "शुक्रिया, यह मेरे लिए बहुत मायने रखता है! अपने बारे में भी बताइए, क्योंकि अच्छी बातचीत दोनों तरफ़ से होती है।",
+        "te": "థాంక్యూ, ఇది నాకు చాలా విలువైనది! మీ గురించి కూడా చెప్పండి, మంచి సంభాషణ రెండు వైపులా ఉండాలి."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Do you know Virat Kohli?",
+      "hi": "क्या आप विराट कोहली को जानते हैं?",
+      "te": "విరాట్ కోహ్లీ మీకు తెలుసా?"
+    },
+    "also": {
+      "en": [
+        "Do you know this film star?",
+        "Do you know this famous person?",
+        "Do you know Prabhas?"
+      ],
+      "hi": [
+        "क्या आप इस मशहूर इंसान को जानते हैं?",
+        "क्या आप शाहरुख खान को जानते हैं?"
+      ],
+      "te": [
+        "ఈ ప్రముఖ వ్యక్తి మీకు తెలుసా?",
+        "ప్రభాస్ మీకు తెలుసా?"
+      ]
+    },
+    "answer": {
+      "en": "Like everybody, I know the name! People reach that place with years of hard work, and I respect that. Are you a fan?",
+      "hi": "सबकी तरह, नाम तो मैं भी जानता हूँ! लोग वहाँ बरसों की मेहनत से पहुँचते हैं, और मैं उसका सम्मान करता हूँ। क्या आप फ़ैन हैं?",
+      "te": "అందరిలాగే, ఆ పేరు నాకూ తెలుసు! ఏళ్ళ తరబడి కష్టపడితేనే ఆ స్థాయికి చేరుకుంటారు, దాన్ని గౌరవిస్తాను. మీరు ఫ్యానా?"
+    },
+    "otherAnswers": [
+      {
+        "en": "Who has not heard that name! What I like to study is the discipline behind the fame. What do you admire most?",
+        "hi": "यह नाम किसने नहीं सुना! मुझे तो शोहरत के पीछे का अनुशासन सीखना पसंद है। आपको सबसे ज़्यादा क्या अच्छा लगता है?",
+        "te": "ఆ పేరు ఎవరు వినలేదు! పేరు వెనక ఉన్న క్రమశిక్షణ నుంచి నేర్చుకోవడం నాకు ఇష్టం. మీకు బాగా నచ్చేది ఏంటి?"
+      },
+      {
+        "en": "A famous name! But I don't want to tell stories that are not mine. Tell me, why do you like them?",
+        "hi": "मशहूर नाम है! लेकिन जो कहानियाँ मेरी नहीं, वे मैं नहीं सुनाना चाहता। बताइए, आपको वे क्यों पसंद हैं?",
+        "te": "చాలా ప్రముఖమైన పేరు! కానీ నావి కాని కథలు చెప్పడం నాకు ఇష్టం లేదు. చెప్పండి, మీకు ఎందుకు ఇష్టం?"
+      },
+      {
+        "en": "Behind every star there is a big team that nobody sees. In films, I am always thinking about that team!",
+        "hi": "हर स्टार के पीछे एक बड़ी टीम होती है जो दिखती नहीं। फ़िल्मों में मेरा ध्यान हमेशा उसी टीम पर रहता है!",
+        "te": "ప్రతి స్టార్ వెనక ఎవరికీ కనిపించని ఒక పెద్ద టీమ్ ఉంటుంది. సినిమాల్లో నా ఆలోచన ఎప్పుడూ ఆ టీమ్ గురించే!"
+      },
+      {
+        "en": "You have good taste in heroes! Learn one good habit from them, and it will help you more than an autograph.",
+        "hi": "हीरो चुनने में आपकी पसंद अच्छी है! उनसे एक अच्छी आदत सीखिए, वह ऑटोग्राफ़ से ज़्यादा काम आएगी।",
+        "te": "హీరోలని ఎంచుకోవడంలో మీ అభిరుచి బాగుంది! వాళ్ళ నుంచి ఒక మంచి అలవాటు నేర్చుకోండి, ఆటోగ్రాఫ్ కంటే అది ఎక్కువ ఉపయోగపడుతుంది."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "How many holidays do we have in 2027?",
+      "hi": "2027 में कितनी छुट्टियाँ हैं?",
+      "te": "2027లో ఎన్ని సెలవులు ఉన్నాయి?"
+    },
+    "also": {
+      "en": [
+        "Tell me the holiday list",
+        "What are the holidays this year?",
+        "How many holidays do we have?",
+        "What is the holiday calendar?",
+        "Which festivals are holidays?",
+        "How many holidays in two thousand twenty seven?"
+      ],
+      "hi": [
+        "छुट्टियों की लिस्ट बताइए",
+        "इस साल कितनी छुट्टियाँ हैं?",
+        "कौन कौन सी छुट्टियाँ हैं?",
+        "कितनी छुट्टियाँ मिलती हैं?",
+        "हॉलिडे लिस्ट बताइए"
+      ],
+      "te": [
+        "సెలవుల లిస్ట్ చెప్పండి",
+        "ఈ సంవత్సరం ఎన్ని సెలవులు ఉన్నాయి?",
+        "ఏ ఏ సెలవులు ఉన్నాయి?",
+        "హాలిడే లిస్ట్ చెప్పండి",
+        "ఏ పండుగలకి సెలవు ఉంది?"
+      ]
+    },
+    "answer": {
+      "en": "Our Hyderabad office has twelve official holidays in twenty twenty seven. There are three in January, two in March, one each in April, May and September, three in October, and one in December. I can give you the dates for any month.",
+      "hi": "दो हज़ार सत्ताईस में हमारे हैदराबाद ऑफ़िस के बारह आधिकारिक अवकाश हैं। जनवरी में तीन, मार्च में दो, अप्रैल, मई और सितंबर में एक-एक, अक्टूबर में तीन, और दिसंबर में एक। आप किसी भी महीने की तारीखें पूछ सकते हैं।",
+      "te": "రెండు వేల ఇరవై ఏడులో మా హైదరాబాద్ ఆఫీస్‌కి పన్నెండు అధికారిక సెలవులు ఉన్నాయి. జనవరిలో మూడు, మార్చిలో రెండు, ఏప్రిల్, మే, సెప్టెంబర్‌లో ఒక్కొక్కటి, అక్టోబర్‌లో మూడు, డిసెంబర్‌లో ఒకటి. మీరు ఏ నెల తేదీలైనా అడగవచ్చు."
+    },
+    "otherAnswers": [
+      {
+        "en": "We observe twelve holidays in the year. They are New Year's Day, Makara Sankranti, Republic Day, Maha Shivaratri, Ramzan, Ugadi, May Day, Ganesh Chaturthi, Gandhi Jayanti, Dussehra, Diwali and Christmas. Please tell me which date you would like to know.",
+        "hi": "हम साल में बारह अवकाश रखते हैं। नव वर्ष, मकर संक्रांति, गणतंत्र दिवस, महाशिवरात्रि, ईद-उल-फ़ित्र, उगादी, मई दिवस, गणेश चतुर्थी, गांधी जयंती, दशहरा, दिवाली और क्रिसमस। कृपया बताइए, आप किसकी तारीख जानना चाहेंगे।",
+        "te": "మేము సంవత్సరంలో పన్నెండు సెలవులు పాటిస్తాం. నూతన సంవత్సరం, మకర సంక్రాంతి, గణతంత్ర దినోత్సవం, మహా శివరాత్రి, రంజాన్, ఉగాది, మే డే, వినాయక చవితి, గాంధీ జయంతి, దసరా, దీపావళి, క్రిస్మస్. మీకు ఏ తేదీ కావాలో దయచేసి చెప్పండి."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is the next holiday?",
+      "hi": "अगली छुट्टी कब है?",
+      "te": "తర్వాతి సెలవు ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "Is tomorrow a holiday?",
+        "Is today a holiday?",
+        "What is the upcoming holiday?",
+        "When do we get a holiday?",
+        "Which festival is coming next?"
+      ],
+      "hi": [
+        "क्या कल ऑफ़िस की छुट्टी है?",
+        "क्या आज छुट्टी है?",
+        "क्या कल छुट्टी है?",
+        "आने वाली छुट्टी कौन सी है?",
+        "छुट्टी कब है?"
+      ],
+      "te": [
+        "రేపు ఆఫీస్‌కి సెలవా?",
+        "ఈరోజు సెలవా?",
+        "రేపు సెలవు ఉందా?",
+        "నెక్స్ట్ హాలిడే ఎప్పుడు?",
+        "సెలవు ఎప్పుడు?"
+      ]
+    },
+    "nextDate": true,
+    "answer": {
+      "en": "All the official holidays for twenty twenty seven have been completed. Please contact our HR team for the new holiday list.",
+      "hi": "दो हज़ार सत्ताईस के सभी आधिकारिक अवकाश पूरे हो चुके हैं। नई अवकाश सूची के लिए कृपया हमारी एचआर टीम से संपर्क कीजिए।",
+      "te": "రెండు వేల ఇరవై ఏడు అధికారిక సెలవులన్నీ పూర్తయ్యాయి. కొత్త సెలవుల జాబితా కోసం దయచేసి మా హెచ్ఆర్ టీమ్‌ని సంప్రదించండి."
+    }
+  },
+  {
+    "ask": {
+      "en": "Which holidays are in January?",
+      "hi": "जनवरी में कौन सी छुट्टियाँ हैं?",
+      "te": "జనవరిలో ఏ సెలవులు ఉన్నాయి?"
+    },
+    "also": {
+      "en": [
+        "Is there a holiday in January?",
+        "How many holidays are in January?"
+      ],
+      "hi": [
+        "क्या जनवरी में छुट्टी है?",
+        "जनवरी में कितनी छुट्टियाँ हैं?"
+      ],
+      "te": [
+        "జనవరిలో సెలవు ఉందా?",
+        "జనవరిలో ఎన్ని సెలవులు ఉన్నాయి?"
+      ]
+    },
+    "answer": {
+      "en": "We have three official holidays in January. New Year's Day is on Friday the first, Makara Sankranti is on Friday the fifteenth, and Republic Day is on Tuesday the twenty sixth.",
+      "hi": "जनवरी में हमारे तीन आधिकारिक अवकाश हैं। नव वर्ष एक तारीख, शुक्रवार को, मकर संक्रांति पंद्रह तारीख, शुक्रवार को, और गणतंत्र दिवस छब्बीस तारीख, मंगलवार को है।",
+      "te": "జనవరిలో మాకు మూడు అధికారిక సెలవులు ఉన్నాయి. నూతన సంవత్సరం ఒకటో తేదీ శుక్రవారం, మకర సంక్రాంతి పదిహేనో తేదీ శుక్రవారం, గణతంత్ర దినోత్సవం ఇరవై ఆరో తేదీ మంగళవారం."
+    },
+    "otherAnswers": [
+      {
+        "en": "In January, our Hyderabad office is closed on three days. The first for New Year's Day, the fifteenth for Makara Sankranti, and the twenty sixth for Republic Day.",
+        "hi": "जनवरी में हमारा हैदराबाद ऑफ़िस तीन दिन बंद रहता है। एक तारीख को नव वर्ष, पंद्रह को मकर संक्रांति, और छब्बीस को गणतंत्र दिवस के लिए।",
+        "te": "జనవరిలో మా హైదరాబాద్ ఆఫీస్‌కి మూడు రోజులు సెలవు. ఒకటో తేదీ నూతన సంవత్సరం, పదిహేనో తేదీ మకర సంక్రాంతి, ఇరవై ఆరో తేదీ గణతంత్ర దినోత్సవం."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Which holidays are in March?",
+      "hi": "मार्च में कौन सी छुट्टियाँ हैं?",
+      "te": "మార్చిలో ఏ సెలవులు ఉన్నాయి?"
+    },
+    "also": {
+      "en": [
+        "Is there a holiday in March?",
+        "How many holidays are in March?"
+      ],
+      "hi": [
+        "क्या मार्च में छुट्टी है?",
+        "मार्च में कितनी छुट्टियाँ हैं?"
+      ],
+      "te": [
+        "మార్చిలో సెలవు ఉందా?",
+        "మార్చిలో ఎన్ని సెలవులు ఉన్నాయి?"
+      ]
+    },
+    "answer": {
+      "en": "We have two official holidays in March. Maha Shivaratri is on Saturday the sixth, and Ramzan, Eid ul Fitr, is on Wednesday the tenth.",
+      "hi": "मार्च में हमारे दो आधिकारिक अवकाश हैं। महाशिवरात्रि छह तारीख, शनिवार को, और ईद-उल-फ़ित्र दस तारीख, बुधवार को है।",
+      "te": "మార్చిలో మాకు రెండు అధికారిక సెలవులు ఉన్నాయి. మహా శివరాత్రి ఆరో తేదీ శనివారం, రంజాన్ పదో తేదీ బుధవారం."
+    },
+    "otherAnswers": [
+      {
+        "en": "In March, our Hyderabad office is closed on two days. The sixth for Maha Shivaratri, and the tenth for Ramzan.",
+        "hi": "मार्च में हमारा हैदराबाद ऑफ़िस दो दिन बंद रहता है। छह तारीख को महाशिवरात्रि, और दस तारीख को ईद-उल-फ़ित्र के लिए।",
+        "te": "మార్చిలో మా హైదరాబాద్ ఆఫీస్‌కి రెండు రోజులు సెలవు. ఆరో తేదీ మహా శివరాత్రి, పదో తేదీ రంజాన్."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Which holidays are in October?",
+      "hi": "अक्टूबर में कौन सी छुट्टियाँ हैं?",
+      "te": "అక్టోబర్లో ఏ సెలవులు ఉన్నాయి?"
+    },
+    "also": {
+      "en": [
+        "Is there a holiday in October?",
+        "How many holidays are in October?"
+      ],
+      "hi": [
+        "क्या अक्टूबर में छुट्टी है?",
+        "अक्टूबर में कितनी छुट्टियाँ हैं?"
+      ],
+      "te": [
+        "అక్టోబర్లో సెలవు ఉందా?",
+        "అక్టోబర్లో ఎన్ని సెలవులు ఉన్నాయి?"
+      ]
+    },
+    "answer": {
+      "en": "We have three official holidays in October. Gandhi Jayanti is on Saturday the second, Dussehra is on Saturday the ninth, and Diwali is on Friday the twenty ninth.",
+      "hi": "अक्टूबर में हमारे तीन आधिकारिक अवकाश हैं। गांधी जयंती दो तारीख, शनिवार को, दशहरा नौ तारीख, शनिवार को, और दिवाली उनतीस तारीख, शुक्रवार को है।",
+      "te": "అక్టోబర్‌లో మాకు మూడు అధికారిక సెలవులు ఉన్నాయి. గాంధీ జయంతి రెండో తేదీ శనివారం, దసరా తొమ్మిదో తేదీ శనివారం, దీపావళి ఇరవై తొమ్మిదో తేదీ శుక్రవారం."
+    },
+    "otherAnswers": [
+      {
+        "en": "In October, our Hyderabad office is closed on three days. The second for Gandhi Jayanti, the ninth for Dussehra, and the twenty ninth for Diwali.",
+        "hi": "अक्टूबर में हमारा हैदराबाद ऑफ़िस तीन दिन बंद रहता है। दो तारीख को गांधी जयंती, नौ को दशहरा, और उनतीस को दिवाली के लिए।",
+        "te": "అక్టోబర్‌లో మా హైదరాబాద్ ఆఫీస్‌కి మూడు రోజులు సెలవు. రెండో తేదీ గాంధీ జయంతి, తొమ్మిదో తేదీ దసరా, ఇరవై తొమ్మిదో తేదీ దీపావళి."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Which months have no holidays?",
+      "hi": "किन महीनों में छुट्टी नहीं है?",
+      "te": "ఏ నెలల్లో సెలవులు లేవు?"
+    },
+    "also": {
+      "en": [
+        "Is there a holiday in February, June, July, August or November?",
+        "Is Independence Day a holiday?",
+        "Is there a holiday in February?",
+        "Which holidays are in February?",
+        "Is there a holiday in June?",
+        "Which holidays are in June?",
+        "Is there a holiday in July?",
+        "Which holidays are in July?",
+        "Is there a holiday in August?",
+        "Which holidays are in August?",
+        "Is there a holiday in November?",
+        "Which holidays are in November?",
+        "Is August fifteenth a holiday?",
+        "Do we have leave on fifteenth August?",
+        "Is there a holiday on 15 August?"
+      ],
+      "hi": [
+        "क्या स्वतंत्रता दिवस की छुट्टी है?",
+        "क्या फ़रवरी में छुट्टी है?",
+        "फ़रवरी में कौन सी छुट्टियाँ हैं?",
+        "क्या जून में छुट्टी है?",
+        "जून में कौन सी छुट्टियाँ हैं?",
+        "क्या जुलाई में छुट्टी है?",
+        "जुलाई में कौन सी छुट्टियाँ हैं?",
+        "क्या अगस्त में छुट्टी है?",
+        "अगस्त में कौन सी छुट्टियाँ हैं?",
+        "क्या नवंबर में छुट्टी है?",
+        "नवंबर में कौन सी छुट्टियाँ हैं?",
+        "क्या पंद्रह अगस्त की छुट्टी है?",
+        "क्या 15 अगस्त को छुट्टी है?"
+      ],
+      "te": [
+        "స్వాతంత్ర్య దినోత్సవం సెలవు ఉందా?",
+        "ఫిబ్రవరిలో సెలవు ఉందా?",
+        "ఫిబ్రవరిలో ఏ సెలవులు ఉన్నాయి?",
+        "జూన్లో సెలవు ఉందా?",
+        "జూన్లో ఏ సెలవులు ఉన్నాయి?",
+        "జూలైలో సెలవు ఉందా?",
+        "జూలైలో ఏ సెలవులు ఉన్నాయి?",
+        "ఆగస్టులో సెలవు ఉందా?",
+        "ఆగస్టులో ఏ సెలవులు ఉన్నాయి?",
+        "నవంబర్లో సెలవు ఉందా?",
+        "నవంబర్లో ఏ సెలవులు ఉన్నాయి?",
+        "ఆగస్టు పదిహేనుకి సెలవు ఉందా?",
+        "ఆగస్టు 15 సెలవు ఉందా?"
+      ]
+    },
+    "answer": {
+      "en": "There are no official holidays in February, June, July, August and November of twenty twenty seven. Independence Day falls on a Sunday this time.",
+      "hi": "दो हज़ार सत्ताईस में फ़रवरी, जून, जुलाई, अगस्त और नवंबर में कोई आधिकारिक अवकाश नहीं है। इस बार स्वतंत्रता दिवस रविवार को है।",
+      "te": "రెండు వేల ఇరవై ఏడులో ఫిబ్రవరి, జూన్, జూలై, ఆగస్టు, నవంబర్ నెలల్లో అధికారిక సెలవులు లేవు. ఈసారి స్వాతంత్ర్య దినోత్సవం ఆదివారం వచ్చింది."
+    },
+    "otherAnswers": [
+      {
+        "en": "Our holiday list has no holidays in February, June, July, August and November. If you need leave in those months, please inform your team lead in advance.",
+        "hi": "हमारी अवकाश सूची में फ़रवरी, जून, जुलाई, अगस्त और नवंबर में कोई अवकाश नहीं है। इन महीनों में छुट्टी चाहिए, तो कृपया अपने टीम लीड को पहले से सूचित कीजिए।",
+        "te": "మా సెలవుల జాబితాలో ఫిబ్రవరి, జూన్, జూలై, ఆగస్టు, నవంబర్ నెలల్లో సెలవులు లేవు. ఆ నెలల్లో సెలవు కావాలంటే, దయచేసి మీ టీమ్ లీడ్‌కి ముందుగా తెలియజేయండి."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Which holidays fall on a Friday or Saturday?",
+      "hi": "कौन सी छुट्टियाँ शुक्रवार या शनिवार को हैं?",
+      "te": "ఏ సెలవులు శుక్రవారం లేదా శనివారం వచ్చాయి?"
+    },
+    "also": {
+      "en": [
+        "Are there any long weekends?",
+        "Which holidays fall on a weekend?"
+      ],
+      "hi": [
+        "क्या कोई लॉन्ग वीकेंड है?",
+        "कौन सी छुट्टियाँ वीकेंड पर हैं?"
+      ],
+      "te": [
+        "లాంగ్ వీకెండ్స్ ఉన్నాయా?",
+        "ఏ సెలవులు వీకెండ్‌లో వచ్చాయి?"
+      ]
+    },
+    "answer": {
+      "en": "Three holidays fall on a Friday: New Year's Day, Makara Sankranti and Diwali. Six fall on a Saturday: Maha Shivaratri, May Day, Ganesh Chaturthi, Gandhi Jayanti, Dussehra and Christmas.",
+      "hi": "तीन अवकाश शुक्रवार को हैं, नव वर्ष, मकर संक्रांति और दिवाली। छह अवकाश शनिवार को हैं, महाशिवरात्रि, मई दिवस, गणेश चतुर्थी, गांधी जयंती, दशहरा और क्रिसमस।",
+      "te": "మూడు సెలవులు శుక్రవారం వచ్చాయి, నూతన సంవత్సరం, మకర సంక్రాంతి, దీపావళి. ఆరు సెలవులు శనివారం వచ్చాయి, మహా శివరాత్రి, మే డే, వినాయక చవితి, గాంధీ జయంతి, దసరా, క్రిస్మస్."
+    },
+    "otherAnswers": [
+      {
+        "en": "In twenty twenty seven, three of our official holidays are on a Friday and six are on a Saturday. The Friday holidays are New Year's Day, Makara Sankranti and Diwali.",
+        "hi": "दो हज़ार सत्ताईस में हमारे तीन आधिकारिक अवकाश शुक्रवार को और छह शनिवार को हैं। शुक्रवार के अवकाश हैं नव वर्ष, मकर संक्रांति और दिवाली।",
+        "te": "రెండు వేల ఇరవై ఏడులో మా అధికారిక సెలవుల్లో మూడు శుక్రవారం, ఆరు శనివారం వచ్చాయి. శుక్రవారం వచ్చినవి నూతన సంవత్సరం, మకర సంక్రాంతి, దీపావళి."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "Is Holi a holiday?",
+      "hi": "क्या होली की छुट्टी है?",
+      "te": "హోలీకి సెలవు ఉందా?"
+    },
+    "also": {
+      "en": [
+        "Is Good Friday a holiday?",
+        "Is Bakrid, Bonalu or Sri Rama Navami a holiday?",
+        "Is Bonalu a holiday?",
+        "Is Sri Rama Navami a holiday?",
+        "Is Bakrid a holiday?"
+      ],
+      "hi": [
+        "क्या गुड फ्राइडे की छुट्टी है?",
+        "क्या राम नवमी की छुट्टी है?",
+        "क्या बकरीद की छुट्टी है?"
+      ],
+      "te": [
+        "గుడ్ ఫ్రైడే సెలవు ఉందా?",
+        "శ్రీరామ నవమి సెలవు ఉందా?",
+        "బోనాలకి సెలవు ఉందా?",
+        "బక్రీద్ సెలవు ఉందా?"
+      ]
+    },
+    "answer": {
+      "en": "That day is not on the official holiday list of our Hyderabad office for twenty twenty seven. If you would like to take leave, please inform your team lead in advance.",
+      "hi": "वह दिन दो हज़ार सत्ताईस के लिए हमारे हैदराबाद ऑफ़िस की आधिकारिक अवकाश सूची में नहीं है। यदि आप छुट्टी लेना चाहते हैं, तो कृपया अपने टीम लीड को पहले से सूचित कीजिए।",
+      "te": "ఆ రోజు రెండు వేల ఇరవై ఏడుకి మా హైదరాబాద్ ఆఫీస్ అధికారిక సెలవుల జాబితాలో లేదు. మీకు సెలవు కావాలంటే, దయచేసి మీ టీమ్ లీడ్‌కి ముందుగా తెలియజేయండి."
+    },
+    "otherAnswers": [
+      {
+        "en": "Our office observes twelve official holidays, and that day is not one of them. For a personal leave, please speak with your team lead or HR.",
+        "hi": "हमारे ऑफ़िस में बारह आधिकारिक अवकाश हैं, और वह दिन उनमें शामिल नहीं है। निजी छुट्टी के लिए कृपया अपने टीम लीड या एचआर से बात कीजिए।",
+        "te": "మా ఆఫీస్‌కి పన్నెండు అధికారిక సెలవులు ఉన్నాయి, ఆ రోజు వాటిలో లేదు. వ్యక్తిగత సెలవు కోసం దయచేసి మీ టీమ్ లీడ్‌తో లేదా హెచ్ఆర్‌తో మాట్లాడండి."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is New Year?",
+      "hi": "नया साल कब है?",
+      "te": "న్యూ ఇయర్ ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "Is New Year a holiday?",
+        "When is the New Year holiday?",
+        "Is the office open on New Year?",
+        "Do we get leave for New Year?"
+      ],
+      "hi": [
+        "न्यू ईयर कब है?",
+        "क्या नया साल की छुट्टी है?",
+        "नया साल की छुट्टी कब है?",
+        "क्या न्यू ईयर की छुट्टी है?",
+        "न्यू ईयर की छुट्टी कब है?",
+        "क्या नया साल पर ऑफ़िस खुला है?",
+        "नया साल पर छुट्टी मिलेगी?",
+        "क्या न्यू ईयर पर ऑफ़िस खुला है?",
+        "न्यू ईयर पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "కొత్త సంవత్సరం ఎప్పుడు?",
+        "న్యూ ఇయర్ సెలవు ఉందా?",
+        "న్యూ ఇయర్ సెలవు ఎప్పుడు?",
+        "కొత్త సంవత్సరం సెలవు ఉందా?",
+        "కొత్త సంవత్సరం సెలవు ఎప్పుడు?",
+        "న్యూ ఇయర్కి ఆఫీస్ ఉంటుందా?",
+        "న్యూ ఇయర్కి సెలవా?",
+        "న్యూ ఇయర్ సెలవు ఇస్తారా?",
+        "కొత్త సంవత్సరంకి ఆఫీస్ ఉంటుందా?",
+        "కొత్త సంవత్సరంకి సెలవా?",
+        "కొత్త సంవత్సరం సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-01-01",
+    "answer": {
+      "en": "New Year's Day is on the first of January, twenty twenty seven, which is a Friday. It is an official holiday for our Hyderabad office.",
+      "hi": "नव वर्ष एक जनवरी दो हज़ार सत्ताईस, शुक्रवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "నూతన సంవత్సరం రెండు వేల ఇరవై ఏడు, జనవరి ఒకటో తేదీ, శుక్రవారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of New Year's Day, our Hyderabad office has a holiday on Friday, the first of January. I wish you and your family a happy and successful New Year.",
+        "hi": "नव वर्ष के अवसर पर, एक जनवरी, शुक्रवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। आपको और आपके परिवार को नव वर्ष की हार्दिक शुभकामनाएँ।",
+        "te": "నూతన సంవత్సరం సందర్భంగా, జనవరి ఒకటో తేదీ, శుక్రవారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. మీకు, మీ కుటుంబానికి నూతన సంవత్సర శుభాకాంక్షలు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is Sankranti?",
+      "hi": "संक्रांति कब है?",
+      "te": "సంక్రాంతి ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "When is Makara Sankranti?",
+        "When is Pongal?",
+        "Is Sankranti a holiday?",
+        "When is the Sankranti holiday?",
+        "Is Makara Sankranti a holiday?",
+        "When is the Makara Sankranti holiday?",
+        "Is Pongal a holiday?",
+        "When is the Pongal holiday?",
+        "Is the office open on Sankranti?",
+        "Do we get leave for Sankranti?",
+        "Is the office open on Makara Sankranti?",
+        "Do we get leave for Makara Sankranti?",
+        "Is the office open on Pongal?",
+        "Do we get leave for Pongal?"
+      ],
+      "hi": [
+        "मकर संक्रांति कब है?",
+        "क्या संक्रांति की छुट्टी है?",
+        "संक्रांति की छुट्टी कब है?",
+        "क्या मकर संक्रांति की छुट्टी है?",
+        "मकर संक्रांति की छुट्टी कब है?",
+        "क्या संक्रांति पर ऑफ़िस खुला है?",
+        "संक्रांति पर छुट्टी मिलेगी?",
+        "क्या मकर संक्रांति पर ऑफ़िस खुला है?",
+        "मकर संक्रांति पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "మకర సంక్రాంతి ఎప్పుడు?",
+        "సంక్రాంతి సెలవు ఉందా?",
+        "సంక్రాంతి సెలవు ఎప్పుడు?",
+        "మకర సంక్రాంతి సెలవు ఉందా?",
+        "మకర సంక్రాంతి సెలవు ఎప్పుడు?",
+        "సంక్రాంతికి ఆఫీస్ ఉంటుందా?",
+        "సంక్రాంతికి సెలవా?",
+        "సంక్రాంతి సెలవు ఇస్తారా?",
+        "మకర సంక్రాంతికి ఆఫీస్ ఉంటుందా?",
+        "మకర సంక్రాంతికి సెలవా?",
+        "మకర సంక్రాంతి సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-01-15",
+    "answer": {
+      "en": "Makara Sankranti is on the fifteenth of January, twenty twenty seven, which is a Friday. It is an official holiday for our Hyderabad office.",
+      "hi": "मकर संक्रांति पंद्रह जनवरी दो हज़ार सत्ताईस, शुक्रवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "మకర సంక్రాంతి రెండు వేల ఇరవై ఏడు, జనవరి పదిహేనో తేదీ, శుక్రవారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of Makara Sankranti, our Hyderabad office has a holiday on Friday, the fifteenth of January. I wish you and your family a joyful Sankranti.",
+        "hi": "मकर संक्रांति के अवसर पर, पंद्रह जनवरी, शुक्रवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। आपको और आपके परिवार को मकर संक्रांति की हार्दिक शुभकामनाएँ।",
+        "te": "మకర సంక్రాంతి సందర్భంగా, జనవరి పదిహేనో తేదీ, శుక్రవారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. మీకు, మీ కుటుంబానికి సంక్రాంతి శుభాకాంక్షలు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is Republic Day?",
+      "hi": "गणतंत्र दिवस कब है?",
+      "te": "రిపబ్లిక్ డే ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "Is Republic Day a holiday?",
+        "When is the Republic Day holiday?",
+        "Is the office open on Republic Day?",
+        "Do we get leave for Republic Day?"
+      ],
+      "hi": [
+        "रिपब्लिक डे कब है?",
+        "क्या गणतंत्र दिवस की छुट्टी है?",
+        "गणतंत्र दिवस की छुट्टी कब है?",
+        "क्या रिपब्लिक डे की छुट्टी है?",
+        "रिपब्लिक डे की छुट्टी कब है?",
+        "क्या गणतंत्र दिवस पर ऑफ़िस खुला है?",
+        "गणतंत्र दिवस पर छुट्टी मिलेगी?",
+        "क्या रिपब्लिक डे पर ऑफ़िस खुला है?",
+        "रिपब्लिक डे पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "గణతంత్ర దినోత్సవం ఎప్పుడు?",
+        "రిపబ్లిక్ డే సెలవు ఉందా?",
+        "రిపబ్లిక్ డే సెలవు ఎప్పుడు?",
+        "గణతంత్ర దినోత్సవం సెలవు ఉందా?",
+        "గణతంత్ర దినోత్సవం సెలవు ఎప్పుడు?",
+        "రిపబ్లిక్ డేకి ఆఫీస్ ఉంటుందా?",
+        "రిపబ్లిక్ డేకి సెలవా?",
+        "రిపబ్లిక్ డే సెలవు ఇస్తారా?",
+        "గణతంత్ర దినోత్సవంకి ఆఫీస్ ఉంటుందా?",
+        "గణతంత్ర దినోత్సవంకి సెలవా?",
+        "గణతంత్ర దినోత్సవం సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-01-26",
+    "answer": {
+      "en": "Republic Day is on the twenty sixth of January, twenty twenty seven, which is a Tuesday. It is an official holiday for our Hyderabad office.",
+      "hi": "गणतंत्र दिवस छब्बीस जनवरी दो हज़ार सत्ताईस, मंगलवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "గణతంత్ర దినోత్సవం రెండు వేల ఇరవై ఏడు, జనవరి ఇరవై ఆరో తేదీ, మంగళవారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of Republic Day, our Hyderabad office has a holiday on Tuesday, the twenty sixth of January. It is a proud day for all of us.",
+        "hi": "गणतंत्र दिवस के अवसर पर, छब्बीस जनवरी, मंगलवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। यह हम सभी के लिए गर्व का दिन है।",
+        "te": "గణతంత్ర దినోత్సవం సందర్భంగా, జనవరి ఇరవై ఆరో తేదీ, మంగళవారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. ఇది మనందరికీ గర్వకారణమైన రోజు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is Shivaratri?",
+      "hi": "शिवरात्रि कब है?",
+      "te": "శివరాత్రి ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "When is Maha Shivaratri?",
+        "Is Shivaratri a holiday?",
+        "When is the Shivaratri holiday?",
+        "Is Maha Shivaratri a holiday?",
+        "When is the Maha Shivaratri holiday?",
+        "Is the office open on Shivaratri?",
+        "Do we get leave for Shivaratri?",
+        "Is the office open on Maha Shivaratri?",
+        "Do we get leave for Maha Shivaratri?"
+      ],
+      "hi": [
+        "महाशिवरात्रि कब है?",
+        "क्या शिवरात्रि की छुट्टी है?",
+        "शिवरात्रि की छुट्टी कब है?",
+        "क्या महाशिवरात्रि की छुट्टी है?",
+        "महाशिवरात्रि की छुट्टी कब है?",
+        "क्या शिवरात्रि पर ऑफ़िस खुला है?",
+        "शिवरात्रि पर छुट्टी मिलेगी?",
+        "क्या महाशिवरात्रि पर ऑफ़िस खुला है?",
+        "महाशिवरात्रि पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "మహా శివరాత్రి ఎప్పుడు?",
+        "శివరాత్రి సెలవు ఉందా?",
+        "శివరాత్రి సెలవు ఎప్పుడు?",
+        "మహా శివరాత్రి సెలవు ఉందా?",
+        "మహా శివరాత్రి సెలవు ఎప్పుడు?",
+        "శివరాత్రికి ఆఫీస్ ఉంటుందా?",
+        "శివరాత్రికి సెలవా?",
+        "శివరాత్రి సెలవు ఇస్తారా?",
+        "మహా శివరాత్రికి ఆఫీస్ ఉంటుందా?",
+        "మహా శివరాత్రికి సెలవా?",
+        "మహా శివరాత్రి సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-03-06",
+    "answer": {
+      "en": "Maha Shivaratri is on the sixth of March, twenty twenty seven, which is a Saturday. It is an official holiday for our Hyderabad office.",
+      "hi": "महाशिवरात्रि छह मार्च दो हज़ार सत्ताईस, शनिवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "మహా శివరాత్రి రెండు వేల ఇరవై ఏడు, మార్చి ఆరో తేదీ, శనివారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of Maha Shivaratri, our Hyderabad office has a holiday on Saturday, the sixth of March. I wish you and your family peace and good health.",
+        "hi": "महाशिवरात्रि के अवसर पर, छह मार्च, शनिवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। आपको और आपके परिवार को महाशिवरात्रि की हार्दिक शुभकामनाएँ।",
+        "te": "మహా శివరాత్రి సందర్భంగా, మార్చి ఆరో తేదీ, శనివారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. మీకు, మీ కుటుంబానికి మహా శివరాత్రి శుభాకాంక్షలు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is Ramzan?",
+      "hi": "रमज़ान कब है?",
+      "te": "రంజాన్ ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "When is Eid?",
+        "When is Eid ul Fitr?",
+        "When is Ramadan?",
+        "Is Ramzan a holiday?",
+        "When is the Ramzan holiday?",
+        "Is Eid a holiday?",
+        "When is the Eid holiday?",
+        "Is Eid ul Fitr a holiday?",
+        "When is the Eid ul Fitr holiday?",
+        "Is Ramadan a holiday?",
+        "When is the Ramadan holiday?",
+        "Is the office open on Ramzan?",
+        "Do we get leave for Ramzan?",
+        "Is the office open on Eid?",
+        "Do we get leave for Eid?",
+        "Is the office open on Eid ul Fitr?",
+        "Do we get leave for Eid ul Fitr?",
+        "Is the office open on Ramadan?",
+        "Do we get leave for Ramadan?"
+      ],
+      "hi": [
+        "ईद कब है?",
+        "ईद-उल-फ़ित्र कब है?",
+        "क्या रमज़ान की छुट्टी है?",
+        "रमज़ान की छुट्टी कब है?",
+        "क्या ईद की छुट्टी है?",
+        "ईद की छुट्टी कब है?",
+        "क्या ईद-उल-फ़ित्र की छुट्टी है?",
+        "ईद-उल-फ़ित्र की छुट्टी कब है?",
+        "क्या रमज़ान पर ऑफ़िस खुला है?",
+        "रमज़ान पर छुट्टी मिलेगी?",
+        "क्या ईद पर ऑफ़िस खुला है?",
+        "ईद पर छुट्टी मिलेगी?",
+        "क्या ईद-उल-फ़ित्र पर ऑफ़िस खुला है?",
+        "ईद-उल-फ़ित्र पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "ఈద్ ఎప్పుడు?",
+        "రంజాన్ సెలవు ఉందా?",
+        "రంజాన్ సెలవు ఎప్పుడు?",
+        "ఈద్ సెలవు ఉందా?",
+        "ఈద్ సెలవు ఎప్పుడు?",
+        "రంజాన్కి ఆఫీస్ ఉంటుందా?",
+        "రంజాన్కి సెలవా?",
+        "రంజాన్ సెలవు ఇస్తారా?",
+        "ఈద్కి ఆఫీస్ ఉంటుందా?",
+        "ఈద్కి సెలవా?",
+        "ఈద్ సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-03-10",
+    "answer": {
+      "en": "Ramzan, Eid ul Fitr, is on the tenth of March, twenty twenty seven, which is a Wednesday. It is an official holiday for our Hyderabad office.",
+      "hi": "ईद-उल-फ़ित्र दस मार्च दो हज़ार सत्ताईस, बुधवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "రంజాన్ పండుగ రెండు వేల ఇరవై ఏడు, మార్చి పదో తేదీ, బుధవారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of Ramzan, Eid ul Fitr, our Hyderabad office has a holiday on Wednesday, the tenth of March. I wish you and your family a blessed Eid.",
+        "hi": "ईद-उल-फ़ित्र के अवसर पर, दस मार्च, बुधवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। आपको और आपके परिवार को ईद की हार्दिक शुभकामनाएँ।",
+        "te": "రంజాన్ పండుగ సందర్భంగా, మార్చి పదో తేదీ, బుధవారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. మీకు, మీ కుటుంబానికి రంజాన్ శుభాకాంక్షలు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is Ugadi?",
+      "hi": "उगादी कब है?",
+      "te": "ఉగాది ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "Which holidays are in April?",
+        "Is there a holiday in April?",
+        "When is Telugu New Year?",
+        "Is Ugadi a holiday?",
+        "When is the Ugadi holiday?",
+        "Is Telugu New Year a holiday?",
+        "When is the Telugu New Year holiday?",
+        "Is the office open on Ugadi?",
+        "Do we get leave for Ugadi?",
+        "Is the office open on Telugu New Year?",
+        "Do we get leave for Telugu New Year?"
+      ],
+      "hi": [
+        "अप्रैल में कौन सी छुट्टियाँ हैं?",
+        "क्या अप्रैल में छुट्टी है?",
+        "क्या उगादी की छुट्टी है?",
+        "उगादी की छुट्टी कब है?",
+        "क्या उगादी पर ऑफ़िस खुला है?",
+        "उगादी पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "ఏప్రిల్లో ఏ సెలవులు ఉన్నాయి?",
+        "ఏప్రిల్లో సెలవు ఉందా?",
+        "తెలుగు సంవత్సరాది ఎప్పుడు?",
+        "ఉగాది సెలవు ఉందా?",
+        "ఉగాది సెలవు ఎప్పుడు?",
+        "తెలుగు సంవత్సరాది సెలవు ఉందా?",
+        "తెలుగు సంవత్సరాది సెలవు ఎప్పుడు?",
+        "ఉగాదికి ఆఫీస్ ఉంటుందా?",
+        "ఉగాదికి సెలవా?",
+        "ఉగాది సెలవు ఇస్తారా?",
+        "తెలుగు సంవత్సరాదికి ఆఫీస్ ఉంటుందా?",
+        "తెలుగు సంవత్సరాదికి సెలవా?",
+        "తెలుగు సంవత్సరాది సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-04-07",
+    "answer": {
+      "en": "Ugadi is on the seventh of April, twenty twenty seven, which is a Wednesday. It is an official holiday for our Hyderabad office.",
+      "hi": "उगादी सात अप्रैल दो हज़ार सत्ताईस, बुधवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "ఉగాది రెండు వేల ఇరవై ఏడు, ఏప్రిల్ ఏడో తేదీ, బుధవారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of Ugadi, our Hyderabad office has a holiday on Wednesday, the seventh of April. I wish you and your family a prosperous Ugadi.",
+        "hi": "उगादी के अवसर पर, सात अप्रैल, बुधवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। आपको और आपके परिवार को उगादी की हार्दिक शुभकामनाएँ।",
+        "te": "ఉగాది సందర్భంగా, ఏప్రిల్ ఏడో తేదీ, బుధవారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. మీకు, మీ కుటుంబానికి ఉగాది శుభాకాంక్షలు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is May Day?",
+      "hi": "मई दिवस कब है?",
+      "te": "మే డే ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "Which holidays are in May?",
+        "Is there a holiday in May?",
+        "When is Labour Day?",
+        "Is May Day a holiday?",
+        "When is the May Day holiday?",
+        "Is Labour Day a holiday?",
+        "When is the Labour Day holiday?",
+        "Is the office open on May Day?",
+        "Do we get leave for May Day?",
+        "Is the office open on Labour Day?",
+        "Do we get leave for Labour Day?"
+      ],
+      "hi": [
+        "मई में कौन सी छुट्टियाँ हैं?",
+        "क्या मई में छुट्टी है?",
+        "मज़दूर दिवस कब है?",
+        "मे डे कब है?",
+        "क्या मई दिवस की छुट्टी है?",
+        "मई दिवस की छुट्टी कब है?",
+        "क्या मज़दूर दिवस की छुट्टी है?",
+        "मज़दूर दिवस की छुट्टी कब है?",
+        "क्या मे डे की छुट्टी है?",
+        "मे डे की छुट्टी कब है?",
+        "क्या मई दिवस पर ऑफ़िस खुला है?",
+        "मई दिवस पर छुट्टी मिलेगी?",
+        "क्या मज़दूर दिवस पर ऑफ़िस खुला है?",
+        "मज़दूर दिवस पर छुट्टी मिलेगी?",
+        "क्या मे डे पर ऑफ़िस खुला है?",
+        "मे डे पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "మే నెలలో ఏ సెలవులు ఉన్నాయి?",
+        "మే నెలలో సెలవు ఉందా?",
+        "కార్మిక దినోత్సవం ఎప్పుడు?",
+        "మే డే సెలవు ఉందా?",
+        "మే డే సెలవు ఎప్పుడు?",
+        "కార్మిక దినోత్సవం సెలవు ఉందా?",
+        "కార్మిక దినోత్సవం సెలవు ఎప్పుడు?",
+        "మే డేకి ఆఫీస్ ఉంటుందా?",
+        "మే డేకి సెలవా?",
+        "మే డే సెలవు ఇస్తారా?",
+        "కార్మిక దినోత్సవంకి ఆఫీస్ ఉంటుందా?",
+        "కార్మిక దినోత్సవంకి సెలవా?",
+        "కార్మిక దినోత్సవం సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-05-01",
+    "answer": {
+      "en": "May Day is on the first of May, twenty twenty seven, which is a Saturday. It is an official holiday for our Hyderabad office.",
+      "hi": "मई दिवस एक मई दो हज़ार सत्ताईस, शनिवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "మే డే రెండు వేల ఇరవై ఏడు, మే ఒకటో తేదీ, శనివారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of May Day, our Hyderabad office has a holiday on Saturday, the first of May. We thank every member of our team for their hard work.",
+        "hi": "मई दिवस के अवसर पर, एक मई, शनिवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। हम अपनी टीम के हर सदस्य को उनकी मेहनत के लिए धन्यवाद देते हैं।",
+        "te": "మే డే సందర్భంగా, మే ఒకటో తేదీ, శనివారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. మా టీమ్‌లోని ప్రతి ఒక్కరి కృషికి ధన్యవాదాలు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is Ganesh Chaturthi?",
+      "hi": "गणेश चतुर्थी कब है?",
+      "te": "వినాయక చవితి ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "Which holidays are in September?",
+        "Is there a holiday in September?",
+        "When is Vinayaka Chavithi?",
+        "Is Ganesh Chaturthi a holiday?",
+        "When is the Ganesh Chaturthi holiday?",
+        "Is Vinayaka Chavithi a holiday?",
+        "When is the Vinayaka Chavithi holiday?",
+        "Is the office open on Ganesh Chaturthi?",
+        "Do we get leave for Ganesh Chaturthi?",
+        "Is the office open on Vinayaka Chavithi?",
+        "Do we get leave for Vinayaka Chavithi?"
+      ],
+      "hi": [
+        "सितंबर में कौन सी छुट्टियाँ हैं?",
+        "क्या सितंबर में छुट्टी है?",
+        "विनायक चतुर्थी कब है?",
+        "क्या गणेश चतुर्थी की छुट्टी है?",
+        "गणेश चतुर्थी की छुट्टी कब है?",
+        "क्या विनायक चतुर्थी की छुट्टी है?",
+        "विनायक चतुर्थी की छुट्टी कब है?",
+        "क्या गणेश चतुर्थी पर ऑफ़िस खुला है?",
+        "गणेश चतुर्थी पर छुट्टी मिलेगी?",
+        "क्या विनायक चतुर्थी पर ऑफ़िस खुला है?",
+        "विनायक चतुर्थी पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "సెప్టెంబర్లో ఏ సెలవులు ఉన్నాయి?",
+        "సెప్టెంబర్లో సెలవు ఉందా?",
+        "గణేష్ చతుర్థి ఎప్పుడు?",
+        "వినాయక చవితి సెలవు ఉందా?",
+        "వినాయక చవితి సెలవు ఎప్పుడు?",
+        "గణేష్ చతుర్థి సెలవు ఉందా?",
+        "గణేష్ చతుర్థి సెలవు ఎప్పుడు?",
+        "వినాయక చవితికి ఆఫీస్ ఉంటుందా?",
+        "వినాయక చవితికి సెలవా?",
+        "వినాయక చవితి సెలవు ఇస్తారా?",
+        "గణేష్ చతుర్థికి ఆఫీస్ ఉంటుందా?",
+        "గణేష్ చతుర్థికి సెలవా?",
+        "గణేష్ చతుర్థి సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-09-04",
+    "answer": {
+      "en": "Ganesh Chaturthi is on the fourth of September, twenty twenty seven, which is a Saturday. It is an official holiday for our Hyderabad office.",
+      "hi": "गणेश चतुर्थी चार सितंबर दो हज़ार सत्ताईस, शनिवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "వినాయక చవితి రెండు వేల ఇరవై ఏడు, సెప్టెంబర్ నాలుగో తేదీ, శనివారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of Ganesh Chaturthi, our Hyderabad office has a holiday on Saturday, the fourth of September. I wish you and your family a happy Ganesh Chaturthi.",
+        "hi": "गणेश चतुर्थी के अवसर पर, चार सितंबर, शनिवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। आपको और आपके परिवार को गणेश चतुर्थी की हार्दिक शुभकामनाएँ।",
+        "te": "వినాయక చవితి సందర్భంగా, సెప్టెంబర్ నాలుగో తేదీ, శనివారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. మీకు, మీ కుటుంబానికి వినాయక చవితి శుభాకాంక్షలు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is Gandhi Jayanti?",
+      "hi": "गांधी जयंती कब है?",
+      "te": "గాంధీ జయంతి ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "When is Mahatma Gandhi Jayanti?",
+        "Is Gandhi Jayanti a holiday?",
+        "When is the Gandhi Jayanti holiday?",
+        "Is Mahatma Gandhi Jayanti a holiday?",
+        "When is the Mahatma Gandhi Jayanti holiday?",
+        "Is the office open on Gandhi Jayanti?",
+        "Do we get leave for Gandhi Jayanti?",
+        "Is the office open on Mahatma Gandhi Jayanti?",
+        "Do we get leave for Mahatma Gandhi Jayanti?"
+      ],
+      "hi": [
+        "महात्मा गांधी जयंती कब है?",
+        "क्या गांधी जयंती की छुट्टी है?",
+        "गांधी जयंती की छुट्टी कब है?",
+        "क्या महात्मा गांधी जयंती की छुट्टी है?",
+        "महात्मा गांधी जयंती की छुट्टी कब है?",
+        "क्या गांधी जयंती पर ऑफ़िस खुला है?",
+        "गांधी जयंती पर छुट्टी मिलेगी?",
+        "क्या महात्मा गांधी जयंती पर ऑफ़िस खुला है?",
+        "महात्मा गांधी जयंती पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "మహాత్మా గాంధీ జయంతి ఎప్పుడు?",
+        "గాంధీ జయంతి సెలవు ఉందా?",
+        "గాంధీ జయంతి సెలవు ఎప్పుడు?",
+        "మహాత్మా గాంధీ జయంతి సెలవు ఉందా?",
+        "మహాత్మా గాంధీ జయంతి సెలవు ఎప్పుడు?",
+        "గాంధీ జయంతికి ఆఫీస్ ఉంటుందా?",
+        "గాంధీ జయంతికి సెలవా?",
+        "గాంధీ జయంతి సెలవు ఇస్తారా?",
+        "మహాత్మా గాంధీ జయంతికి ఆఫీస్ ఉంటుందా?",
+        "మహాత్మా గాంధీ జయంతికి సెలవా?",
+        "మహాత్మా గాంధీ జయంతి సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-10-02",
+    "answer": {
+      "en": "Gandhi Jayanti is on the second of October, twenty twenty seven, which is a Saturday. It is an official holiday for our Hyderabad office.",
+      "hi": "गांधी जयंती दो अक्टूबर दो हज़ार सत्ताईस, शनिवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "గాంధీ జయంతి రెండు వేల ఇరవై ఏడు, అక్టోబర్ రెండో తేదీ, శనివారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of Gandhi Jayanti, our Hyderabad office has a holiday on Saturday, the second of October. We remember Mahatma Gandhi with respect on this day.",
+        "hi": "गांधी जयंती के अवसर पर, दो अक्टूबर, शनिवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। इस दिन हम महात्मा गांधी को आदर के साथ याद करते हैं।",
+        "te": "గాంధీ జయంతి సందర్భంగా, అక్టోబర్ రెండో తేదీ, శనివారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. ఈ రోజున మహాత్మా గాంధీని గౌరవంగా స్మరించుకుంటాం."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is Dussehra?",
+      "hi": "दशहरा कब है?",
+      "te": "దసరా ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "When is Dasara?",
+        "When is Vijayadashami?",
+        "Is Dussehra a holiday?",
+        "When is the Dussehra holiday?",
+        "Is Dasara a holiday?",
+        "When is the Dasara holiday?",
+        "Is Vijayadashami a holiday?",
+        "When is the Vijayadashami holiday?",
+        "Is the office open on Dussehra?",
+        "Do we get leave for Dussehra?",
+        "Is the office open on Dasara?",
+        "Do we get leave for Dasara?",
+        "Is the office open on Vijayadashami?",
+        "Do we get leave for Vijayadashami?"
+      ],
+      "hi": [
+        "विजयादशमी कब है?",
+        "क्या दशहरा की छुट्टी है?",
+        "दशहरा की छुट्टी कब है?",
+        "क्या विजयादशमी की छुट्टी है?",
+        "विजयादशमी की छुट्टी कब है?",
+        "क्या दशहरा पर ऑफ़िस खुला है?",
+        "दशहरा पर छुट्टी मिलेगी?",
+        "क्या विजयादशमी पर ऑफ़िस खुला है?",
+        "विजयादशमी पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "విజయదశమి ఎప్పుడు?",
+        "దసరా సెలవు ఉందా?",
+        "దసరా సెలవు ఎప్పుడు?",
+        "విజయదశమి సెలవు ఉందా?",
+        "విజయదశమి సెలవు ఎప్పుడు?",
+        "దసరాకి ఆఫీస్ ఉంటుందా?",
+        "దసరాకి సెలవా?",
+        "దసరా సెలవు ఇస్తారా?",
+        "విజయదశమికి ఆఫీస్ ఉంటుందా?",
+        "విజయదశమికి సెలవా?",
+        "విజయదశమి సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-10-09",
+    "answer": {
+      "en": "Dussehra is on the ninth of October, twenty twenty seven, which is a Saturday. It is an official holiday for our Hyderabad office.",
+      "hi": "दशहरा नौ अक्टूबर दो हज़ार सत्ताईस, शनिवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "దసరా రెండు వేల ఇరవై ఏడు, అక్టోబర్ తొమ్మిదో తేదీ, శనివారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of Dussehra, our Hyderabad office has a holiday on Saturday, the ninth of October. I wish you and your family a happy Dussehra.",
+        "hi": "दशहरे के अवसर पर, नौ अक्टूबर, शनिवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। आपको और आपके परिवार को दशहरे की हार्दिक शुभकामनाएँ।",
+        "te": "దసరా సందర్భంగా, అక్టోబర్ తొమ్మిదో తేదీ, శనివారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. మీకు, మీ కుటుంబానికి దసరా శుభాకాంక్షలు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is Diwali?",
+      "hi": "दिवाली कब है?",
+      "te": "దీపావళి ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "When is Deepavali?",
+        "Is Diwali a holiday?",
+        "When is the Diwali holiday?",
+        "Is Deepavali a holiday?",
+        "When is the Deepavali holiday?",
+        "Is the office open on Diwali?",
+        "Do we get leave for Diwali?",
+        "Is the office open on Deepavali?",
+        "Do we get leave for Deepavali?"
+      ],
+      "hi": [
+        "दीपावली कब है?",
+        "क्या दिवाली की छुट्टी है?",
+        "दिवाली की छुट्टी कब है?",
+        "क्या दीपावली की छुट्टी है?",
+        "दीपावली की छुट्टी कब है?",
+        "क्या दिवाली पर ऑफ़िस खुला है?",
+        "दिवाली पर छुट्टी मिलेगी?",
+        "क्या दीपावली पर ऑफ़िस खुला है?",
+        "दीपावली पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "దివాళి ఎప్పుడు?",
+        "దీపావళి సెలవు ఉందా?",
+        "దీపావళి సెలవు ఎప్పుడు?",
+        "దివాళి సెలవు ఉందా?",
+        "దివాళి సెలవు ఎప్పుడు?",
+        "దీపావళికి ఆఫీస్ ఉంటుందా?",
+        "దీపావళికి సెలవా?",
+        "దీపావళి సెలవు ఇస్తారా?",
+        "దివాళికి ఆఫీస్ ఉంటుందా?",
+        "దివాళికి సెలవా?",
+        "దివాళి సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-10-29",
+    "answer": {
+      "en": "Diwali is on the twenty ninth of October, twenty twenty seven, which is a Friday. It is an official holiday for our Hyderabad office.",
+      "hi": "दिवाली उनतीस अक्टूबर दो हज़ार सत्ताईस, शुक्रवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "దీపావళి రెండు వేల ఇరవై ఏడు, అక్టోబర్ ఇరవై తొమ్మిదో తేదీ, శుక్రవారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of Diwali, our Hyderabad office has a holiday on Friday, the twenty ninth of October. I wish you and your family a happy and safe Diwali.",
+        "hi": "दिवाली के अवसर पर, उनतीस अक्टूबर, शुक्रवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। आपको और आपके परिवार को दिवाली की हार्दिक शुभकामनाएँ।",
+        "te": "దీపావళి సందర్భంగా, అక్టోబర్ ఇరవై తొమ్మిదో తేదీ, శుక్రవారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. మీకు, మీ కుటుంబానికి దీపావళి శుభాకాంక్షలు."
+      }
+    ]
+  },
+  {
+    "ask": {
+      "en": "When is Christmas?",
+      "hi": "क्रिसमस कब है?",
+      "te": "క్రిస్మస్ ఎప్పుడు?"
+    },
+    "also": {
+      "en": [
+        "Which holidays are in December?",
+        "Is there a holiday in December?",
+        "Is Christmas a holiday?",
+        "When is the Christmas holiday?",
+        "Is the office open on Christmas?",
+        "Do we get leave for Christmas?"
+      ],
+      "hi": [
+        "दिसंबर में कौन सी छुट्टियाँ हैं?",
+        "क्या दिसंबर में छुट्टी है?",
+        "क्या क्रिसमस की छुट्टी है?",
+        "क्रिसमस की छुट्टी कब है?",
+        "क्या क्रिसमस पर ऑफ़िस खुला है?",
+        "क्रिसमस पर छुट्टी मिलेगी?"
+      ],
+      "te": [
+        "డిసెంబర్లో ఏ సెలవులు ఉన్నాయి?",
+        "డిసెంబర్లో సెలవు ఉందా?",
+        "క్రిస్మస్ సెలవు ఉందా?",
+        "క్రిస్మస్ సెలవు ఎప్పుడు?",
+        "క్రిస్మస్కి ఆఫీస్ ఉంటుందా?",
+        "క్రిస్మస్కి సెలవా?",
+        "క్రిస్మస్ సెలవు ఇస్తారా?"
+      ]
+    },
+    "date": "2027-12-25",
+    "answer": {
+      "en": "Christmas is on the twenty fifth of December, twenty twenty seven, which is a Saturday. It is an official holiday for our Hyderabad office.",
+      "hi": "क्रिसमस पच्चीस दिसंबर दो हज़ार सत्ताईस, शनिवार को है। इस दिन हमारे हैदराबाद ऑफ़िस में आधिकारिक अवकाश है।",
+      "te": "క్రిస్మస్ రెండు వేల ఇరవై ఏడు, డిసెంబర్ ఇరవై ఐదో తేదీ, శనివారం నాడు వస్తుంది. ఆ రోజు మా హైదరాబాద్ ఆఫీస్‌కి అధికారిక సెలవు."
+    },
+    "otherAnswers": [
+      {
+        "en": "On the occasion of Christmas, our Hyderabad office has a holiday on Saturday, the twenty fifth of December. I wish you and your family a merry Christmas.",
+        "hi": "क्रिसमस के अवसर पर, पच्चीस दिसंबर, शनिवार को हमारे हैदराबाद ऑफ़िस में अवकाश है। आपको और आपके परिवार को क्रिसमस की हार्दिक शुभकामनाएँ।",
+        "te": "క్రిస్మస్ సందర్భంగా, డిసెంబర్ ఇరవై ఐదో తేదీ, శనివారం నాడు మా హైదరాబాద్ ఆఫీస్‌కి సెలవు. మీకు, మీ కుటుంబానికి క్రిస్మస్ శుభాకాంక్షలు."
       }
     ]
   }

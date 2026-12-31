@@ -8,7 +8,7 @@ import { createApp } from '../server/app.ts';
 import { LocalBrain } from '../server/brain.ts';
 import { setEnvValue } from '../server/keys.ts';
 import { loadPersona } from '../server/persona.ts';
-import { askedLanguage, asksToRepeat, findQuestion } from '../server/questions.ts';
+import { askedLanguage, asksToRepeat, comingUp, findQuestion } from '../server/questions.ts';
 import { takeSpeakable } from '../server/sentences.ts';
 import { listen, persona, startFakes } from './fakes.ts';
 
@@ -321,8 +321,23 @@ test('known questions are recognised as speech-to-text writes them, and others a
   for (const other of [
     'What is your age?', 'Can you tell me about your movies?',
     'అపార్ట్‌మెంట్ గురించి చెప్పండి',
-    'Who is your favourite director?', 'आपके कितने बच्चे हैं?', 'आप कहाँ रहते हैं?', 'మీకు పిల్లలు ఉన్నారా?', 'మీరు ఎక్కడ ఉంటారు?',
+    'आपके कितने बच्चे हैं?', 'आप कहाँ रहते हैं?', 'మీకు పిల్లలు ఉన్నారా?', 'మీరు ఎక్కడ ఉంటారు?',
   ]) assert.equal(found(other), undefined, other);
+});
+
+test('holidays: each is found in every language, and the next one follows the date', () => {
+  const { questions } = loadPersona(resolve(import.meta.dirname, '../persona'));
+  const found = (asked: string) => findQuestion(questions, asked)?.ask.en;
+  for (const [asked, question] of [
+    ['when is diwali', 'When is Diwali?'], ['is ugadi a holiday', 'When is Ugadi?'], ['संक्रांति कब है', 'When is Sankranti?'], ['దసరా ఎప్పుడు', 'When is Dussehra?'],
+    ['is there a holiday in april', 'When is Ugadi?'], ['which holidays are in november', 'Which months have no holidays?'], ['is tomorrow a holiday', 'When is the next holiday?'],
+    ['happy diwali', 'Happy new year'], ['who is mahatma gandhi', 'Who is Mahatma Gandhi?'],
+  ]) assert.equal(found(asked!), question, asked);
+  const next = (year: number, month: number, day: number) => comingUp(questions, new Date(year, month - 1, day, 23))?.ask.en;
+  assert.equal(next(2026, 12, 30), 'When is New Year?');
+  assert.equal(next(2027, 1, 26), 'When is Republic Day?');
+  assert.equal(next(2027, 1, 27), 'When is Shivaratri?');
+  assert.equal(next(2027, 12, 26), undefined);
 });
 
 test('local AI in a browser call: finds the answer that fits by meaning, or offers another topic', async () => {

@@ -1,15 +1,12 @@
 import { BrowserCall } from './browser-call.js';
 import { Call } from './call.js';
+import { drawLight } from './light.js';
 import { Preview } from './preview.js';
 import { drawSetup } from './setup.js';
 import { LANGUAGES, STRINGS } from './strings.js';
+import { drawVoice } from './voice.js';
 
 const $ = id => document.getElementById(id);
-const make = (tag, properties, ...children) => {
-  const node = Object.assign(document.createElement(tag), properties);
-  node.append(...children);
-  return node;
-};
 const persona = await (await fetch('/api/persona')).json();
 
 /** During setup, the owner can look through the call screen without API keys. */
@@ -29,19 +26,12 @@ let state = 'connecting';
 let countdown;
 let note = null; // A function giving the note in the current language.
 
-for (const element of document.querySelectorAll('[data-name]')) element.textContent = persona.name;
-for (const image of document.querySelectorAll('[data-portrait]')) image.alt = persona.name;
-$('brand').textContent = $('call-brand').textContent = persona.brand;
+$('name').textContent = $('photo').alt = persona.name;
+$('brand').alt = persona.brand;
 const firstName = persona.name.split(' ')[0];
 if (!persona.mode && !previewing) $('start').disabled = true;
 // Once calls work, the page shows visitors' content only. Keys can still go in .env.
 if (!persona.mode) drawSetup($('setup'), persona);
-
-/** Runs a change to the page as a smooth transition, where the browser can. */
-function animate(change) {
-  if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(change);
-  else change();
-}
 
 /** Writes everything on the page. */
 function drawLanguage() {
@@ -52,10 +42,7 @@ function drawLanguage() {
   $('tagline').textContent = persona.tagline[language];
   $('bio').textContent = persona.bio[language];
   $('start-label').textContent = previewing ? words.preview : !persona.mode ? words.soon : words.start(firstName);
-  $('topics').replaceChildren(...persona.topics[language].map(topic => make('li', { textContent: topic })));
   $('invitation').textContent = persona.invitation[language];
-  $('back').setAttribute('aria-label', words.back);
-
   labelTheme();
   drawStatus();
   drawNote();
@@ -97,15 +84,9 @@ function showTimeLeft(seconds) {
 }
 
 function show(view) {
-  animate(() => {
-    $('page').hidden = view !== 'profile';
-    $('call').hidden = view !== 'call';
-    $('site-header').hidden = view === 'call';
-    document.body.dataset.view = view;
-    scrollTo(0, 0);
-    if (view === 'profile') $('start').focus({ focusVisible: false });
-    else $('end').focus({ focusVisible: false });
-  });
+  document.body.dataset.view = view;
+  scrollTo(0, 0);
+  $(view === 'profile' ? 'start' : 'end').focus({ focusVisible: false });
 }
 
 function endCall(message) {
@@ -155,16 +136,23 @@ async function startCall() {
 
 $('theme').addEventListener('click', () => {
   const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  animate(() => { root.dataset.theme = next; labelTheme(); });
+  root.dataset.theme = next;
+  labelTheme();
   try { localStorage.setItem('theme', next); } catch { /* storage blocked */ }
 });
 // Where he can't be interrupted by voice, a tap on his photo does it.
-$('call-photo').addEventListener('click', () => call?.interrupt?.());
+$('photo').addEventListener('click', () => call?.interrupt?.());
 $('start').addEventListener('click', startCall);
-$('back').addEventListener('click', () => call?.hangUp());
+// During a call, the name at the top goes back to the first page instead of loading it again.
+$('home').addEventListener('click', event => {
+  if (!call) return;
+  event.preventDefault();
+  call.hangUp();
+});
 $('end').addEventListener('click', () => call?.hangUp());
 $('mute').addEventListener('click', () => (unheard ? call?.openMicrophone() : setMuted(!muted)));
 $('call').addEventListener('pointerdown', () => call?.wake());
 
 drawLanguage();
 $('page').hidden = false;
+drawLight($('light'), $('card'), drawVoice($('voice'), () => state, count => call?.levels?.(count)));

@@ -54,6 +54,12 @@ export function findQuestion(questions: Question[], words: string): Question | u
   return best;
 }
 
+/** The question about the nearest day that isn't over yet, if any. */
+export function comingUp(questions: Question[], now = new Date()): Question | undefined {
+  const today = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map(part => String(part).padStart(2, '0')).join('-');
+  return questions.filter(({ date }) => date && date >= today).sort((a, b) => (a.date! < b.date! ? -1 : 1))[0];
+}
+
 const YES = new Set(`yes yeah yep yup sure ok okay please do go ahead tell me definitely of course why not sir
   हाँ हां हा जी बिल्कुल ज़रूर जरूर बताइए बताओ बताइये ठीक है ओके यस सर
   అవును సరే ఓకే తప్పకుండా చెప్పండి చెప్పు కచ్చితంగా ఖచ్చితంగా హా ఆ యస్ అండి సార్`.split(/\s+/).map(word => word.normalize('NFC')));

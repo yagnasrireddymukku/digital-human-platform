@@ -13,6 +13,10 @@ export interface Question {
   answer: Localized;
   /** The same answer in other words, so callers don't hear it repeated. */
   otherAnswers?: Localized[];
+  /** The day this is about, as 2027-01-26. */
+  date?: string;
+  /** Answered by the question with the nearest coming `date`. Its own answer is for when none is left. */
+  nextDate?: boolean;
 }
 
 export interface Persona {
@@ -41,7 +45,8 @@ export interface Persona {
 }
 
 const LANGUAGE_NAMES: Record<string, string> = { en: 'English', hi: 'Hindi', te: 'Telugu' };
-const PORTRAITS = ['portrait.jpg', 'portrait.jpeg', 'portrait.png', 'portrait.webp'];
+/** The first one found is shown: a cut-out, with nothing behind the person, stands in front of the glass on the page. */
+const PORTRAITS = ['portrait-cutout.webp', 'portrait.jpg', 'portrait.jpeg', 'portrait.png', 'portrait.webp'];
 
 export function loadPersona(dir: string): Persona {
   const raw = JSON.parse(readFileSync(join(dir, 'persona.json'), 'utf8')) as Record<string, unknown>;
@@ -89,8 +94,8 @@ export function loadPersona(dir: string): Persona {
     languages,
     greeting: localized(raw.greeting, 'persona.json: "greeting"'),
     unknownAnswers,
-    questions: questions.map(({ ask, also, answer, otherAnswers }, i) => ({
-      also,
+    questions: questions.map(({ ask, also, answer, otherAnswers, date, nextDate }, i) => ({
+      also, date, nextDate,
       ask: localized(ask, `questions.json: "ask" of question ${i + 1}`),
       answer: localized(answer, `questions.json: "answer" of question ${i + 1}`),
       otherAnswers: otherAnswers?.map(other => localized(other, `questions.json: "otherAnswers" of question ${i + 1}`)),

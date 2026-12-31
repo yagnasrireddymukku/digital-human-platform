@@ -2,7 +2,7 @@ import WebSocket from 'ws';
 import type { Brain, ChatMessage, Language } from './brain.ts';
 import type { Config } from './config.ts';
 import { systemPrompt, type Persona, type Question } from './persona.ts';
-import { askedLanguage, asksToRepeat, findQuestion, saysYes } from './questions.ts';
+import { askedLanguage, asksToRepeat, comingUp, findQuestion, saysYes } from './questions.ts';
 import { spokenReply } from './reply.ts';
 import { languageOf, type Voice } from './voice.ts';
 
@@ -12,8 +12,9 @@ export const asLanguage = (value: unknown): Language => (value === 'hi' || value
 
 /** Everything said word for word on many calls, so its speech can be made ahead of time. */
 export function readyMadeLines(persona: Persona): string[] {
-  return [persona.greeting, ...persona.unknownAnswers.map(answer => answer.text), ...persona.questions.map(question => question.answer),
-    ...persona.questions.flatMap(question => question.otherAnswers ?? [])]
+  return [persona.greeting, ...persona.unknownAnswers.map(answer => answer.text),
+    // The newest questions first, each with all its wordings, so that none has to repeat itself for long.
+    ...persona.questions.toReversed().flatMap(question => [question.answer, ...question.otherAnswers ?? []])]
     .flatMap(text => persona.languages.map(language => text[language]));
 }
 
@@ -100,14 +101,15 @@ export class BrowserSession {
   }
 
   /** A caller hears every wording before one comes again, and a new call goes on from the last call. `again` keeps the wording. */
-  private tell(question: Question, language: Language, again = false): Promise<void> {
+  private tell(asked: Question, language: Language, again = false): Promise<void> {
+    const question = (asked.nextDate && comingUp(this.persona.questions)) || asked;
     this.last = question;
     const answers = [question.answer, ...question.otherAnswers ?? []];
     const before = this.wordings.get(question);
     const start = before !== undefined && again ? before : (before ?? lastWording.get(question) ?? Math.floor(Math.random() * answers.length)) + 1;
     // While the voice is still being prepared, only wordings that play at once are used.
     const order = answers.map((_, i) => (start + i) % answers.length);
-    const wording = order.find(i => this.voice?.isReady?.(answers[i]![language]) ?? true) ?? 0;
+    const wording = order.find(i => this.voice?.isReady?.(answers[i]![language]) ?? true) ?? order[0]!;
     this.wordings.set(question, wording);
     lastWording.set(question, wording);
     return this.recite(answers[wording]![language]);

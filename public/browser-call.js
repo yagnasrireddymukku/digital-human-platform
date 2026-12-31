@@ -1,6 +1,6 @@
 // A call where this browser turns speech into text and speaks the replies.
 // Without a microphone the greeting still plays, and one can be connected during the call.
-// Same interface as Call, plus interrupt() and openMicrophone().
+// Same interface as Call, plus interrupt(), openMicrophone() and levels().
 import { Ears } from './ears.js';
 import { languageOf, Speaker } from './speaker.js';
 
@@ -95,6 +95,8 @@ export class BrowserCall {
     this.#question = '';
     this.#listen();
   }
+
+  levels(count) { return this.#speaker.levels(count); }
 
   wake() {}
   hangUp() { this.#finish('hangup'); }
