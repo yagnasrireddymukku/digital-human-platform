@@ -96,7 +96,7 @@ export async function startFakes() {
   const claude = new FakeClaude();
   const [elevenPort, claudePort] = await Promise.all([listen(eleven.server), listen(claude.server)]);
   const config: Config = {
-    port: 0, host: '127.0.0.1', isLocal: true, callSeconds: 60, maxCalls: 1, idleSeconds: 30, anthropicModel: 'claude-opus-5-6', localModel: '', ollamaUrl: '', voiceEngine: '',
+    port: 0, host: '127.0.0.1', isLocal: true, callSeconds: 60, maxCalls: 1, idleSeconds: 30, anthropicModel: 'claude-opus-5-6', localModel: '', ollamaUrl: '', voiceEngine: '', readyAnswers: true,
     elevenLabsKey: 'secret-key', voiceId: 'voice', elevenLabsWsUrl: `ws://127.0.0.1:${elevenPort}`,
   };
   const anthropic = new Anthropic({ apiKey: 'test', baseURL: `http://127.0.0.1:${claudePort}`, maxRetries: 0 });

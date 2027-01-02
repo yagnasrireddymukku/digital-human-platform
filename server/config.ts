@@ -12,6 +12,8 @@ export interface Config {
   ollamaUrl: string;
   /** Folder with the voice model and reference clip. When set, replies are spoken in the cloned voice. */
   voiceEngine: string;
+  /** True plays the prepared answers in questions.json. False has the AI write every reply, with those answers as its facts. */
+  readyAnswers: boolean;
   elevenLabsKey: string;
   voiceId: string;
   /** Overridable for a regional ElevenLabs endpoint, and for tests. */
@@ -39,6 +41,7 @@ export function loadConfig(): Config {
     localModel: process.env.LOCAL_MODEL || '',
     ollamaUrl: process.env.OLLAMA_URL || 'http://127.0.0.1:11434',
     voiceEngine: process.env.VOICE_ENGINE || '',
+    readyAnswers: process.env.READY_ANSWERS === 'true',
     elevenLabsKey: process.env.ELEVENLABS_API_KEY || '',
     voiceId: process.env.ELEVENLABS_VOICE_ID || '',
     elevenLabsWsUrl: process.env.ELEVENLABS_WS_URL || 'wss://api.elevenlabs.io',

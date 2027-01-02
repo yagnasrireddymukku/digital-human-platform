@@ -26,11 +26,13 @@ const mode = !hasBrain || needsConsent ? null : hasElevenLabs && !config.voiceEn
 const claude = new ClaudeBrain(new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY || 'not-configured' }), config.anthropicModel);
 // A Claude key wins over the local model, which is the free option.
 const local = config.localModel && !process.env.ANTHROPIC_API_KEY ? new LocalBrain(config.ollamaUrl, config.localModel) : null;
-const warmingUp = mode === 'studio' ? local?.warmUp(systemPrompt(persona)) : local?.choose(persona.questions, 'Hello');
+const warmingUp = mode === 'studio' || !config.readyAnswers ? local?.warmUp(systemPrompt(persona)) : local?.choose(persona.questions, 'Hello');
 warmingUp?.then(() => console.log(`The local AI (${config.localModel}) is ready.`), error => console.error(error.message));
 
 const voice = config.voiceEngine && mode === 'browser' ? new LocalVoice(resolve(import.meta.dirname, '..', config.voiceEngine), config.port + 1) : undefined;
-voice?.prepare(readyMadeLines(persona)).then(() => console.log('The cloned voice is ready.'), error => console.error(error.message));
+// Replies written during the call can't be made ahead of time; the greeting can.
+const knownLines = config.readyAnswers ? readyMadeLines(persona) : persona.languages.map(language => persona.greeting[language]);
+voice?.prepare(knownLines).then(() => console.log('The cloned voice is ready.'), error => console.error(error.message));
 
 createApp({ config, persona, brain: local ?? claude, localBrain: Boolean(local), voice, mode, setup, envFile: resolve(import.meta.dirname, '../.env') }).listen(config.port, config.host, () => {
   console.log(`${persona.name}: http://${config.isLocal ? 'localhost' : config.host}:${config.port}`);

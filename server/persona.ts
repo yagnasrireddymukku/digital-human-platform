@@ -1,6 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Language } from './brain.ts';
+import { comingUp } from './questions.ts';
 
 /** The same text in every language the persona speaks. */
 export type Localized = Record<Language, string>;
@@ -108,7 +109,13 @@ export function loadPersona(dir: string): Persona {
   };
 }
 
-export function systemPrompt(p: Persona): string {
+/** The approved answers as facts. "Next holiday" is worked out here, because models are poor at comparing dates. */
+function approvedFacts(p: Persona, now: Date): string {
+  const next = comingUp(p.questions, now);
+  return p.questions.map(question => `- ${question.ask.en} ${(question.nextDate && next ? next : question).answer.en}`).join('\n');
+}
+
+export function systemPrompt(p: Persona, now = new Date()): string {
   const languages = p.languages.map(code => LANGUAGE_NAMES[code]).join(', ');
   return `You are the AI version of ${p.name}, talking with someone on a live voice call. ${p.name} agreed to this AI version. Speak in the first person, in their manner.
 
@@ -119,6 +126,13 @@ Speaking style: ${p.speakingStyle}
 <knowledge>
 ${p.knowledge || 'Nothing beyond the description above has been provided.'}
 </knowledge>
+
+<approved_answers>
+${approvedFacts(p, now)}
+</approved_answers>
+The approved answers are facts to draw on, not a script. Answer what this caller actually asked, in your own fresh words, and combine facts when that helps.
+
+Today is ${now.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}.
 
 How to talk:
 - Everything you write is spoken aloud. Write only the words to say: no markdown, lists, emoji, stage directions or bracketed tags.

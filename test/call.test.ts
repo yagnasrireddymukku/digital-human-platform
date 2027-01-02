@@ -259,6 +259,29 @@ test('browser mode: known questions skip the AI and are answered in the language
   quickApp.closeAllConnections();
 });
 
+test('live answers: the AI writes every reply after the greeting, knowing the approved answers', async () => {
+  const brain = {
+    asked: [] as { system: string; last: string }[],
+    async *write(system: string, messages: { content: string }[]) { this.asked.push({ system, last: messages.at(-1)!.content }); yield 'Written just now.'; },
+    choose: () => assert.fail('must not pick a prepared answer'),
+  };
+  const liveApp = createApp({ ...fakes, brain, config: { ...fakes.config, readyAnswers: false }, persona, mode: 'browser', setup: [], envFile: 'unused' });
+  const livePort = await listen(liveApp);
+  const socket = new WebSocket(`ws://127.0.0.1:${livePort}/call`, { origin: `http://127.0.0.1:${livePort}` });
+  const messages: any[] = [];
+  socket.on('message', data => messages.push(JSON.parse(data.toString())));
+  const ends = () => messages.filter(m => m.type === 'reply_end').length;
+  await until(() => ends() === 1, 'greeting');
+  socket.send(JSON.stringify({ type: 'turn', text: 'who are you', language: 'en' }));
+  await until(() => ends() === 2, 'reply');
+  assert.deepEqual(messages.filter(m => m.type === 'say').map(m => m.text), [persona.greeting.en, 'Written just now.']);
+  assert.equal(brain.asked[0]!.last, 'who are you');
+  assert.match(brain.asked[0]!.system, /Who are you\? Part one\. Part two\./);
+  socket.close();
+  liveApp.close();
+  liveApp.closeAllConnections();
+});
+
 test('the same question is answered in other words, until every wording was used', async () => {
   const texts = ['One.', 'Two.', 'Three.', 'Not ready.'].map(en => ({ en, hi: `${en} hi`, te: `${en} te` }));
   const question = { ...persona.questions[0]!, answer: texts[0]!, otherAnswers: texts.slice(1) };

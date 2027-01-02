@@ -11,7 +11,7 @@ A web page where people hold a live voice call with the digital twin of Madhav R
 | HTML, CSS and JavaScript | The page callers see | Works in the browser with no framework to install or update |
 | WebSocket ([`ws`](https://github.com/websockets/ws)) | The live line between the page and the server | Both sides can send at any moment, so replies are quick and can be interrupted |
 | Chrome's speech recognition | Turns the caller's speech into text | Free, and understands English, Hindi and Telugu. Chrome sends the speech to Google |
-| [Ollama](https://ollama.com) with `gemma4:e4b` | Finds the right ready-made answer when a question is worded differently | Free, and runs on this computer |
+| [Ollama](https://ollama.com) with `gemma4:e4b` | Writes Mike's answers during the call | Free, and runs on this computer |
 | OmniVoice (Python and PyTorch) | Makes the cloned voice | Free for non-commercial use, and recordings stay on this computer |
 
 Claude and ElevenLabs are optional paid services. The app can use them, but doesn't need them.
@@ -19,9 +19,8 @@ Claude and ElevenLabs are optional paid services. The app can use them, but does
 ### What happens in a call
 
 ```
-caller speaks → Chrome turns it into text → Node.js looks for a matching question
-              → if none matches, Ollama picks the closest one
-              → Node.js sends the ready-made voice clip → Chrome plays it
+caller speaks → Chrome turns it into text → Ollama writes an answer from Mike's facts
+              → OmniVoice speaks it in his voice, sentence by sentence → Chrome plays it
 ```
 
 ## How to run it
@@ -32,8 +31,8 @@ These steps are for Windows.
 
 1. Install [Node.js](https://nodejs.org) 24 or later.
 2. Install [Ollama](https://ollama.com) and keep it open.
-3. Unzip the folder and open it. Click the address bar at the top, type `cmd` and press Enter.
-4. Run these one at a time. The first is a 6.6 GB download, needed only once.
+3. Unzip the folder and open it. Double-click `START.bat`: it downloads the AI model the first time (6.6 GB) and starts the app. Wait until it says the local AI and the voice are ready, then go to step 5.
+4. To start it by hand instead, click the address bar at the top, type `cmd`, press Enter and run these one at a time.
 
    ```
    ollama pull gemma4:e4b
@@ -67,11 +66,13 @@ To add Mike's voice, get the `voice-engine` folder from the project owner, put i
 
 ## Change the person or the answers
 
-Use `npm run dev` while you make changes: the app restarts when you save, and you then reload the page. Replace `persona/portrait.jpg` (portrait shape, face in the upper half) and `persona/portrait-cutout.webp`, the same photo without its background, which is the one shown (delete it to show the plain photo), and edit `persona/persona.json`, `persona/questions.json` and `persona/knowledge.md`. New answers need the full voice model to be spoken in the cloned voice: the full ZIP includes it, the small ZIP holds only the clips already made.
+Use `npm run dev` while you make changes: the app restarts when you save, and you then reload the page. Replace `persona/portrait.jpg` (portrait shape, face in the upper half) and `persona/portrait-cutout.webp`, the same photo without its background, which is the one shown (delete it to show the plain photo), and edit `persona/persona.json`, `persona/questions.json` and `persona/knowledge.md`. The full voice model is needed: a ZIP that holds only prepared clips cannot speak new answers.
 
 ## The local AI and Claude
 
-A processor is too slow to write answers during a call, so in browser-voice calls the local AI only finds the ready-made answer in `persona/questions.json` that fits what the caller means. When none fits, the caller hears one of the `unknownAnswers` in `persona/persona.json`, in turn; each offers another topic, and `next` names the question answered if the caller says yes. With the studio voice it writes replies itself; they are more likely to be wrong than Claude's.
+The AI writes every answer itself, using `persona/knowledge.md` and the approved answers in `persona/questions.json` as facts. Only the greeting is prepared. On a processor the voice starts about 6 to 15 seconds after the question, and the local AI needs a minute or two to get ready when the app starts.
+
+For faster calls with approved wording only, set `READY_ANSWERS=true` in `.env`. The local AI then only finds the ready-made answer that fits what the caller means. When none fits, the caller hears one of the `unknownAnswers` in `persona/persona.json`, in turn; each offers another topic, and `next` names the question answered if the caller says yes. Replies the local AI writes are more likely to be wrong than Claude's.
 
 To use Claude instead, put a [Claude API key](https://platform.claude.com/settings/keys) in `.env` as `ANTHROPIC_API_KEY`. It takes over from the local AI.
 
@@ -90,7 +91,7 @@ The app uses the studio voice as soon as an ElevenLabs key is saved, unless `VOI
 
 ## Questions and languages
 
-`persona/questions.json` holds common questions, each with an answer in English, Hindi and Telugu. A caller who asks one hears that exact answer about a second after they stop talking, without the AI. The wording needn't be exact: add other ways of asking under `also`. `otherAnswers` holds the same answer in other words: a caller who asks again hears a different one, and none comes back until all were used. A language model wrote these ahead of time, because writing and speaking a new answer during a call takes over 20 seconds on a processor. Questions worded quite differently are matched by the AI, which adds about a second. The more questions you add, the more callers can ask. `date` gives the day a question is about (the 2027 holidays have one), and a question with `nextDate`, such as "When is the next holiday?", is answered with the nearest of them that isn't over. Have the person approve every answer.
+`persona/questions.json` holds common questions, each with an answer in English, Hindi and Telugu. Normally the AI uses the English answers as facts. The rest of this paragraph is about `READY_ANSWERS=true`. A caller who asks one hears that exact answer about a second after they stop talking, without the AI. The wording needn't be exact: add other ways of asking under `also`. `otherAnswers` holds the same answer in other words: a caller who asks again hears a different one, and none comes back until all were used. A language model wrote these ahead of time, because writing and speaking a new answer during a call takes over 20 seconds on a processor. Questions worded quite differently are matched by the AI, which adds about a second. The more questions you add, the more callers can ask. `date` gives the day a question is about (the 2027 holidays have one), and a question with `nextDate`, such as "When is the next holiday?", is answered with the nearest of them that isn't over. Have the person approve every answer.
 
 There is no language to choose. The browser writes down what the caller says in all three languages at once, and `public/language.js` picks the one that makes sense. The words on the page stay in English; only the voice changes language. The greeting is spoken in the first of the three found in the browser's language settings. A caller can also ask for a language ("tell me about Rotomaker in Telugu", "say that in Hindi").
 
@@ -106,7 +107,7 @@ On the owner's computer, `voice-engine/` holds the OmniVoice model, a complete P
 
 To change the voice, replace `reference-en.wav`, `reference-hi.wav` or `reference-te.wav` with 4 to 7 seconds of clear, lively speech by one person, ending at a pause, and put its exact words in the `.txt` file of the same name. A wrong transcript spoils the voice, and a recording cut off mid-word adds that word to the start of everything it says. Restart the app afterwards.
 
-On a processor alone, making speech takes about as long as saying it. Greetings and the answers in `persona/questions.json` are made ahead of time and kept in `voice-engine/prepared/`, so they play at once. Each new or changed answer takes about 15 seconds per language to make, so the whole set takes several hours the first time. Calls work meanwhile: finished answers play at once, the others are slower. The OmniVoice model weights are licensed for non-commercial use (CC BY-NC); a public or commercial site needs the owners' permission or another voice service.
+On a processor alone, making speech takes about as long as saying it. Greetings, and with `READY_ANSWERS=true` the answers in `persona/questions.json`, are made ahead of time and kept in `voice-engine/prepared/`, so they play at once. Each new or changed answer takes about 15 seconds per language to make, so the whole set takes several hours the first time. Calls work meanwhile: finished answers play at once, the others are slower. The OmniVoice model weights are licensed for non-commercial use (CC BY-NC); a public or commercial site needs the owners' permission or another voice service.
 
 ### With ElevenLabs
 

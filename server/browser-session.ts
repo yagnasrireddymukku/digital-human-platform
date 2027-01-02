@@ -56,7 +56,7 @@ export class BrowserSession {
     this.voice = voice;
     this.persona = persona;
     this.system = systemPrompt(persona);
-    const warm = brain.choose ? brain.choose(persona.questions, 'Hello') : brain.warmUp?.(this.system);
+    const warm = config.readyAnswers && brain.choose ? brain.choose(persona.questions, 'Hello') : brain.warmUp?.(this.system);
     warm?.catch(() => {}); // A real problem shows up on the first answer.
     this.callTimer = setTimeout(() => this.end('time'), config.callSeconds * 1000);
     client.on('message', data => this.receive(data.toString()));
@@ -90,6 +90,7 @@ export class BrowserSession {
 
   /** `rest`: the question without "in Telugu", when the caller asked for a language. */
   private answer(question: string, language: Language, rest?: string): void {
+    if (!this.config.readyAnswers) return void this.compose().catch(error => this.fail(error));
     const { questions } = this.persona;
     const offer = saysYes(question) ? this.offer : undefined;
     this.offer = undefined;

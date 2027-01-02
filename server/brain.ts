@@ -13,8 +13,8 @@ export interface Brain {
   /** Called as a call connects, so the first answer isn't slow. */
   warmUp?(system: string): Promise<void>;
   /**
-   * Finds the question that means what the caller said. Only for AIs too slow to
-   * write an answer during a call: with this, they speak ready-made answers only.
+   * Finds the question that means what the caller said. Used only with
+   * READY_ANSWERS=true, where the local AI speaks ready-made answers only.
    */
   choose?(questions: Question[], said: string, signal?: AbortSignal): Promise<Question | undefined>;
 }
@@ -93,7 +93,11 @@ Write only the number. If no question fits, write 0.`;
   }
 
   async *write(system: string, messages: ChatMessage[], signal: AbortSignal): AsyncGenerator<string> {
-    const response = await this.request([{ role: 'system', content: system }, ...withLanguageReminders(messages)], signal, { num_predict: 300, temperature: 0.6 });
+    const turns = withLanguageReminders(messages);
+    const latest = turns.at(-1);
+    // Without this, a small model recites the approved answers word for word.
+    if (latest) latest.content += "\n(Talk to this caller naturally in new words. Keep the facts, but don't copy sentences from the approved answers.)";
+    const response = await this.request([{ role: 'system', content: system }, ...turns], signal, { num_predict: 300, temperature: 0.6 });
     let buffer = '';
     for await (const part of response.body!.pipeThrough(new TextDecoderStream())) {
       const lines = (buffer + part).split('\n');
@@ -120,7 +124,7 @@ Write only the number. If no question fits, write 0.`;
           think: false,
           keep_alive: '12h',
           // num_gpu 0 uses the processor: small or old graphics cards fail with these models.
-          options: { num_gpu: 0, num_thread: Math.min(16, Math.ceil(availableParallelism() / 2)), num_ctx: 8192, ...options },
+          options: { num_gpu: 0, num_thread: Math.min(16, Math.ceil(availableParallelism() / 2)), num_ctx: 16384, ...options },
         }),
       });
     } catch (error) {
